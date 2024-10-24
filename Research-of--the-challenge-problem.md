@@ -11,3 +11,7 @@ Research Questions:
 
 Answers: 
 After engaging in conversations with various individuals within our community, including local residents, it has become increasingly apparent that email security is a significant concern for many. These discussions revealed a range of worries regarding the potential vulnerabilities that email systems may have, which could expose sensitive personal or institutional information to unauthorized access. People expressed apprehension about the risks of phishing attacks, where deceptive emails are crafted to trick recipients into disclosing personal information or clicking on malicious links. Additionally, there were concerns about the confidentiality and integrity of the data being transmitted, as well as the possibility of unauthorized access to email accounts through weak or compromised passwords. These conversations underscored the need for enhanced security measures to protect email communications, ensuring the privacy of the users and safeguarding their information from potential cyber threats. 
+
+Souces: 
+
+

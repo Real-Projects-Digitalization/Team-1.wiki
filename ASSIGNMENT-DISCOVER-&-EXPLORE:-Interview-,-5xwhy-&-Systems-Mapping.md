@@ -23,6 +23,7 @@ SCE - Real Project DigitalizationbQuestionnaire
 
 
 
+____________________________________________________________________________________________________________________________________
 
 Ask 5x Why is a method to better understand your problem. The idea is for us to go deeply into our problem and examine it from every angle. 
 
@@ -33,6 +34,7 @@ Here comes the solution:....................
 
 
 
+____________________________________________________________________________________________________________________________________ 
 
 Creating a system mapping to get an overview of all entities, flows and relationships that make up the ecosystem around our project. 
 

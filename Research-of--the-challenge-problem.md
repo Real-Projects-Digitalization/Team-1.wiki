@@ -20,4 +20,4 @@ After engaging in conversations with various individuals within our community, i
 Souces: 
 Ransomware Costs in 2023 : https://www.chainalysis.com/blog/ransomware-2024/#:~:text=Ransomware%20payments%20in%202023%20surpassed,ransomware%20is%20an%20escalating%20problem. 
 
-
+82 Must-Know Data Breach Statistics [updated 2024]: https://www.varonis.com/blog/data-breach-statistics 

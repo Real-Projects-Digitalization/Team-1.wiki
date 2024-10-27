@@ -11,3 +11,9 @@ Complete the templates provide for the Value Proposition Canvas and System Map t
 <img width="887" alt="Value Preposition Canvas" src="https://github.com/user-attachments/assets/6a1ffe1f-c3a2-49f6-922b-ff3978ce0920">
 
 Here comes the Solution:................................
+
+
+# System Mapping 
+<img width="899" alt="Systems Mapping" src="https://github.com/user-attachments/assets/57b5b96e-e12a-4789-b794-40504047c305">
+ 
+Here comes the Solution:................................

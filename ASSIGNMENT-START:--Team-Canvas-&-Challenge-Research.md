@@ -1,11 +1,11 @@
-Team Canvas:
+# Team Canvas:
 
 ![Team Canvas](https://github.com/user-attachments/assets/63806d21-78a6-489e-8e90-86b78c6945d4)
 
 ____________________________________________________________________________________________________________________________________
 
 
-Research Questions:  
+# Research Questions:  
 5. Go to the Wiki in your team repository. Create a Wiki page and include the Team Canvas image. You need to find out the URL of the image that you have just uploaded. -DONE  |  
 
 6. Research the challenge problem: Work your way through the material provided for your challenge (video, reading material) and any other sources you find useful. Please look at the videos ‘How to Research’ and ‘Transforming Data’. | 

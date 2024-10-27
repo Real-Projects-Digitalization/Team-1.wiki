@@ -1,5 +1,5 @@
-Interview Questions: 
-SCE - Real Project DigitalizationbQuestionnaire
+# Interview Questions: 
+# SCE - Real Project Digitalization Questionnaire
 
 1. How old are You?
 
@@ -25,6 +25,7 @@ SCE - Real Project DigitalizationbQuestionnaire
 
 ____________________________________________________________________________________________________________________________________
 
+# 5x Why
 Ask 5x Why is a method to better understand your problem. The idea is for us to go deeply into our problem and examine it from every angle. 
 
 Here is how: 
@@ -35,7 +36,7 @@ Here comes the solution:....................
 
 
 ____________________________________________________________________________________________________________________________________ 
-
+# Systems Mapping 
 Creating a system mapping to get an overview of all entities, flows and relationships that make up the ecosystem around our project. 
 
 Here is how:

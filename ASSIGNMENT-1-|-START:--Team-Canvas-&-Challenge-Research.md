@@ -21,7 +21,58 @@ As part of our collaborative effort, this comprehensive wiki page has been creat
 ### Detailed Descriptions of Each Threat: Summarizing the nature and implications of each identified security issue.
 ---- We have thoroughly analyzed the material provided on critical security threats to websites and online applications. This research has primarily focused on understanding various vulnerabilities and how these pose a risk to web security. The material has provided in-depth insight into different types of threats, such as ransomware attacks, code injection, data breaches, and social engineering. Understanding these threats allows us to appreciate the complexity of ensuring robust cyber defense measures.
 
+This research delves into the landscape of critical security threats affecting websites and online applications, providing vital insights into common vulnerabilities and effective mitigation strategies. The focus is on fifteen predominant security issues, ranging from technical exploits to human-centric attacks.
+
+1. Ransomware Attacks: These attacks encrypt a victim's files, demanding ransom for decryption. Regular software updates and offline backups can help mitigate this risk.
+
+2. Data Breaches: Unauthorized access to sensitive data can lead to significant damage. Strong access controls and encryption are crucial for protection.
+
+3. Credential Stuffing Attacks: Attackers exploit reused passwords to access accounts illegally. Unique passwords and multi-factor authentication can prevent such attacks.
+
+4. Weak Passwords and Authentication Issues: Easily guessed passwords leave systems vulnerable. Long, complex passwords and frequent changes enhance security.
+
+5. SPAM and Phishing: These threats trick users into divulging personal information. Secure email practices and verifying suspicious communications are essential defenses.
+
+6. Sensitive Data Leaks: Unauthorized disclosure of confidential information can lead to reputational and financial loss. Encryption and strict data management policies are preventative measures.
+
+7. Lack of Backups: Data loss can occur due to various failures if backups aren't in place. Implementing comprehensive and tested backup strategies is critical for recovery.
+
+8. Failure to Update Systems Regularly: Unpatched systems expose vulnerabilities to attackers. Regularly applying updates and patches helps safeguard against known exploits.
+
 ### Preventative Measures and Best Practices: Practical advice on mitigating risks associated with each threat.
+---Here's a brief outline of preventative measures and best practices for each cybersecurity threat:
+
+1. Ransomware Attacks: 
+   - Maintain regular, offline backups of critical data to ensure access during an attack.
+   - Implement robust security measures, including up-to-date antivirus software and regular patching of all systems.
+
+2. Data Breaches:
+   - Use strong, unique passwords and change them regularly while employing encryption for sensitive data.
+   - Conduct regular security audits and limit access to sensitive data based on necessity.
+
+3. Credential Stuffing Attacks:
+   - Encourage the use of password managers to create and store complex, unique passwords for different accounts.
+   - Implement multi-factor authentication (MFA) to provide an additional layer of security beyond passwords.
+
+4. Weak Passwords and Authentication Issues:
+   - Establish policies requiring the use of complex passwords with a mix of characters, numbers, and symbols.
+   - Regularly update and enforce password policies, and consider biometric authentication methods where feasible.
+
+5. SPAM and Phishing:
+   - Educate users to recognize phishing attempts and verify the authenticity of email senders before clicking links or downloading attachments.
+   - Use advanced email filtering solutions to block fraudulent and suspicious messages.
+
+6. Sensitive Data Leaks:
+   - Apply encryption standards to all sensitive data both in transit and at rest to protect privacy and confidentiality.
+   - Regularly review and update data management policies to minimize chances of accidental leaks and establish clear handling protocols.
+
+7. Lack of Backups:
+   - Develop a comprehensive backup strategy that includes regular, automated backups, stored both on-site and off-site.
+   - Periodically test backup and restoration procedures to confirm data can be effectively recovered.
+
+8. Failure to Update Systems Regularly:
+   - Establish a routine update and patch management schedule to ensure all software is current.
+   - Monitor cybersecurity news for vulnerabilities and patches, and apply them promptly to minimize exposure. 
 
 
 ### Stakeholder Observations: Insights from discussions with domain experts, capturing diverse perspectives on security challenges.

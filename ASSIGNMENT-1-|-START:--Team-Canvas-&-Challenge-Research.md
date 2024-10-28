@@ -23,21 +23,21 @@ As part of our collaborative effort, this comprehensive wiki page has been creat
 
 This research delves into the landscape of critical security threats affecting websites and online applications, providing vital insights into common vulnerabilities and effective mitigation strategies. The focus is on fifteen predominant security issues, ranging from technical exploits to human-centric attacks.
 
-1. Ransomware Attacks: These attacks encrypt a victim's files, demanding ransom for decryption. Regular software updates and offline backups can help mitigate this risk.
+1. Ransomware Attacks: These attacks encrypt a victim's files, demanding ransom for decryption. 
 
-2. Data Breaches: Unauthorized access to sensitive data can lead to significant damage. Strong access controls and encryption are crucial for protection.
+2. Data Breaches: Unauthorized access to sensitive data can lead to significant damage.
 
-3. Credential Stuffing Attacks: Attackers exploit reused passwords to access accounts illegally. Unique passwords and multi-factor authentication can prevent such attacks.
+3. Credential Stuffing Attacks: Attackers exploit reused passwords to access accounts illegally.
 
-4. Weak Passwords and Authentication Issues: Easily guessed passwords leave systems vulnerable. Long, complex passwords and frequent changes enhance security.
+4. Weak Passwords and Authentication Issues: Easily guessed passwords leave systems vulnerable. 
 
-5. SPAM and Phishing: These threats trick users into divulging personal information. Secure email practices and verifying suspicious communications are essential defenses.
+5. SPAM and Phishing: These threats trick users into divulging personal information. 
 
-6. Sensitive Data Leaks: Unauthorized disclosure of confidential information can lead to reputational and financial loss. Encryption and strict data management policies are preventative measures.
+6. Sensitive Data Leaks: Unauthorized disclosure of confidential information can lead to reputational and financial loss.
 
-7. Lack of Backups: Data loss can occur due to various failures if backups aren't in place. Implementing comprehensive and tested backup strategies is critical for recovery.
+7. Lack of Backups: Data loss can occur due to various failures if backups aren't in place. 
 
-8. Failure to Update Systems Regularly: Unpatched systems expose vulnerabilities to attackers. Regularly applying updates and patches helps safeguard against known exploits.
+8. Failure to Update Systems Regularly: Unpatched systems expose vulnerabilities to attackers. 
 
 ### Preventative Measures and Best Practices: Practical advice on mitigating risks associated with each threat.
 ---Here's a brief outline of preventative measures and best practices for each cybersecurity threat:

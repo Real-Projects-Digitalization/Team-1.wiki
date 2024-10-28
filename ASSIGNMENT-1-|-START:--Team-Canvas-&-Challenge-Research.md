@@ -93,6 +93,7 @@ Here's a brief outline of preventative measures and best practices for each cybe
 
 After engaging in conversations with various individuals within our community, including local residents, it has become increasingly apparent that email security is a significant concern for many. These discussions revealed a range of worries regarding the potential vulnerabilities that email systems may have, which could expose sensitive personal or institutional information to unauthorized access. People expressed apprehension about the risks of phishing attacks, where deceptive emails are crafted to trick recipients into disclosing personal information or clicking on malicious links. Additionally, there were concerns about the confidentiality and integrity of the data being transmitted, as well as the possibility of unauthorized access to email accounts through weak or compromised passwords. These conversations underscored the need for enhanced security measures to protect email communications, ensuring the privacy of the users and safeguarding their information from potential cyber threats.
 
+![Cybersecurity Threats and Solutions ](https://github.com/user-attachments/assets/250b72f7-eb48-464d-8f22-e3ccc17334be)
 
 
 ## Links to Additional Resources

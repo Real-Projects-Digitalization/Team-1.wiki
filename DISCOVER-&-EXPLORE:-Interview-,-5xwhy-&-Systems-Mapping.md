@@ -1,4 +1,4 @@
-# Interview Questions: 
+# Interview 
 ## SCE - Real Project Digitalization Questionnaire
 
 1. Introduction (Background)

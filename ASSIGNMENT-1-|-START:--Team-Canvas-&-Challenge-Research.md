@@ -84,13 +84,9 @@ Here's a brief outline of preventative measures and best practices for each cybe
 ## Stakeholder Observations
 ( Insights from discussions with domain experts, capturing diverse perspectives on security challenges.)
 
- 1. IT Security Professionals - Their insights into practical measures for threat prevention and the latest industry best practices were invaluable. Observations highlighted the critical need for continuous monitoring and proactive security measures. 
- 
- 2. Web Developers - 
-
- 3. Business Owners and Decision Makers - Their concerns centered on risk management and the impact of security breaches on business continuity and reputation. This stakeholder group underscored the importance of cost-effective security solutions. 
-
-
+1. Private Person/Employees: Primary users of email systems within an organization. They are both potential targets for phishing and pivotal in implementing security practices. 
+2. IT and Security Teams: Responsible for maintaining and securing email infrastructure and responding to incidents. 
+3. Management and Executives: Oversee cybersecurity strategies and resource allocation.
 
 ## Visual Representations
 ( Mind maps and diagrams illustrate the relationships between different threats and strategies, providing a visual overview of the security landscape.)

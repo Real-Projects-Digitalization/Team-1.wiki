@@ -1,29 +1,36 @@
 # Interview Questions: 
 # SCE - Real Project Digitalization Questionnaire
 
-1.	Introduction (Background)
-o	"Hi, my name is [Your Name]. We’re conducting a study on how people think about digital security and phishing online. I’d love to get your thoughts based on your experiences."
-2.	Meet 'n Greet
-o	Can you share a bit about yourself? What kind of work or studies are you involved in?
-3.	The "Facts" (Comfortable, Easy Questions)
-o	To get started, may I ask your age range?
-o	Can you briefly describe your profession or study area and how it involves using the internet?
-4.	The Heart of the Matter (Topic Introduction)
-o	When using the internet for things like shopping, banking, or work, how secure do you feel? Could you explain why?
-o	What’s your understanding of phishing? Could you describe how it works in your own words?
-5.	Let’s Explore (Deeper Questions)
-o	Have you ever encountered an email or message that you thought was a phishing attempt? What tipped you off, and how did you respond?
-o	On a scale from 1 to 10, how confident do you feel about your ability to spot phishing emails? Can you share why you gave that rating?
-6.	Follow-up/Why Questions
-o	If you've encountered phishing emails before, did that experience change how you think about online security or your behavior online? In what ways?
-o	What steps or strategies do you personally take to stay secure online? Are these habits you’ve developed over time?
-7.	Additional Exploration
-o	Are you aware of any tools, apps, or software that help protect against phishing? Have you used any of them? If so, how do you find them?
-8.	Scenario-based Probing
-o	Imagine you received an email that looks suspicious asking you to log into a bank account. What would be your first reaction, and what steps would you take to confirm its legitimacy?
-9.	Wrap-up
-o	How many different email addresses do you use, and how do you assign them (personal, work, other purposes)?
-o	Is there anything else you’d like to share about your experiences with online security, phishing, or how you stay safe online?
+1. Introduction (Background)
+"Hi, my name is [Your Name]. We’re conducting a study on how people think about digital security and phishing online. I’d love to get your thoughts based on your experiences."
+
+2. Meet 'n Greet
+- Can you share a bit about yourself? What kind of work or studies are you involved in?
+
+3. The "Facts" (Comfortable, Easy Questions)
+- To get started, may I ask your age range?
+- Can you briefly describe your profession or study area and how it involves using the internet?
+ 4. The Heart of the Matter (Topic Introduction)
+- When using the internet for things like shopping, banking, or work, how secure do you feel? Could you explain why?
+- What’s your understanding of phishing? Could you describe how it works in your own words?
+
+5. Let’s Explore (Deeper Questions)
+- Have you ever encountered an email or message that you thought was a phishing attempt? What tipped you off, and how did you respond?
+- On a scale from 1 to 10, how confident do you feel about your ability to spot phishing emails? Can you share why you gave that rating?
+
+6. Follow-up/Why Questions
+- If you've encountered phishing emails before, did that experience change how you think about online security or your behavior online? In what ways?
+- What steps or strategies do you personally take to stay secure online? Are these habits you’ve developed over time?
+
+7. Additional Exploration
+- Are you aware of any tools, apps, or software that help protect against phishing? Have you used any of them? If so, how do you find them?
+
+8. Scenario-based Probing
+- Imagine you received an email that looks suspicious asking you to log into a bank account. What would be your first reaction, and what steps would you take to confirm its legitimacy?
+
+9. Wrap-up
+- How many different email addresses do you use, and how do you assign them (personal, work, other purposes)?
+- Is there anything else you’d like to share about your experiences with online security, phishing, or how you stay safe online?
 
 ____________________________________________________________________________________________________________________________________
 

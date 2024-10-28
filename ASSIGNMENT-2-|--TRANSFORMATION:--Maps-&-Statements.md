@@ -25,6 +25,8 @@ ________________________________________________________________________________
 
 # How might we
 ## Problem Statement 
+<img width="925" alt="How might we" src="https://github.com/user-attachments/assets/bedffb19-65e9-4e2d-a8b6-df997319f84f">
+
 
 Here comes the Solution:................................
 

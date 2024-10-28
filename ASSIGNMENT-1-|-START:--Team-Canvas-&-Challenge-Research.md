@@ -18,8 +18,10 @@ ________________________________________________________________________________
 
 As part of our collaborative effort, this comprehensive wiki page has been created where all team members can compile their research findings. This page serves as a centralized repository of knowledge and features:
 
+
 ### Detailed Descriptions of Each Threat: Summarizing the nature and implications of each identified security issue.
----- We have thoroughly analyzed the material provided on critical security threats to websites and online applications. This research has primarily focused on understanding various vulnerabilities and how these pose a risk to web security. The material has provided in-depth insight into different types of threats, such as ransomware attacks, data breaches, and Phishing. Understanding these threats allows us to appreciate the complexity of ensuring robust cyber defense measures.
+
+- We have thoroughly analyzed the material provided on critical security threats to websites and online applications. This research has primarily focused on understanding various vulnerabilities and how these pose a risk to web security. The material has provided in-depth insight into different types of threats, such as ransomware attacks, data breaches, and Phishing. Understanding these threats allows us to appreciate the complexity of ensuring robust cyber defense measures.
 
 This research delves into the landscape of critical security threats affecting websites and online applications, providing vital insights into common vulnerabilities and effective mitigation strategies. The focus is on fifteen predominant security issues, ranging from technical exploits to human-centric attacks.
 
@@ -39,8 +41,10 @@ This research delves into the landscape of critical security threats affecting w
 
 8. Failure to Update Systems Regularly: Unpatched systems expose vulnerabilities to attackers. 
 
+
 ### Preventative Measures and Best Practices: Practical advice on mitigating risks associated with each threat.
----Here's a brief outline of preventative measures and best practices for each cybersecurity threat:
+
+- Here's a brief outline of preventative measures and best practices for each cybersecurity threat:
 
 1. Ransomware Attacks: 
    - Maintain regular, offline backups of critical data to ensure access during an attack.
@@ -86,10 +90,7 @@ This research delves into the landscape of critical security threats affecting w
 
 ### Visual Representations: Mind maps and diagrams illustrate the relationships between different threats and strategies, providing a visual overview of the security landscape.
 
-Creating this wiki page allowed our team to systematically organize our findings and ensure all members are informed. It also facilitates ongoing updates and knowledge sharing, which is essential given the rapidly evolving nature of cybersecurity threats. 
-
-** Answers: 
-After engaging in conversations with various individuals within our community, including local residents, it has become increasingly apparent that email security is a significant concern for many. These discussions revealed a range of worries regarding the potential vulnerabilities that email systems may have, which could expose sensitive personal or institutional information to unauthorized access. People expressed apprehension about the risks of phishing attacks, where deceptive emails are crafted to trick recipients into disclosing personal information or clicking on malicious links. Additionally, there were concerns about the confidentiality and integrity of the data being transmitted, as well as the possibility of unauthorized access to email accounts through weak or compromised passwords. These conversations underscored the need for enhanced security measures to protect email communications, ensuring the privacy of the users and safeguarding their information from potential cyber threats.**
+- After engaging in conversations with various individuals within our community, including local residents, it has become increasingly apparent that email security is a significant concern for many. These discussions revealed a range of worries regarding the potential vulnerabilities that email systems may have, which could expose sensitive personal or institutional information to unauthorized access. People expressed apprehension about the risks of phishing attacks, where deceptive emails are crafted to trick recipients into disclosing personal information or clicking on malicious links. Additionally, there were concerns about the confidentiality and integrity of the data being transmitted, as well as the possibility of unauthorized access to email accounts through weak or compromised passwords. These conversations underscored the need for enhanced security measures to protect email communications, ensuring the privacy of the users and safeguarding their information from potential cyber threats.**
 
 
 

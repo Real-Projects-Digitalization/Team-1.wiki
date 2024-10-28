@@ -19,7 +19,7 @@ ________________________________________________________________________________
 As part of our collaborative effort, this comprehensive wiki page has been created where all team members can compile their research findings. This page serves as a centralized repository of knowledge and features:
 
 ### Detailed Descriptions of Each Threat: Summarizing the nature and implications of each identified security issue.
----- We have thoroughly analyzed the material provided on critical security threats to websites and online applications. This research has primarily focused on understanding various vulnerabilities and how these pose a risk to web security. The material has provided in-depth insight into different types of threats, such as ransomware attacks, code injection, data breaches, and social engineering. Understanding these threats allows us to appreciate the complexity of ensuring robust cyber defense measures.
+---- We have thoroughly analyzed the material provided on critical security threats to websites and online applications. This research has primarily focused on understanding various vulnerabilities and how these pose a risk to web security. The material has provided in-depth insight into different types of threats, such as ransomware attacks, data breaches, and Phishing. Understanding these threats allows us to appreciate the complexity of ensuring robust cyber defense measures.
 
 This research delves into the landscape of critical security threats affecting websites and online applications, providing vital insights into common vulnerabilities and effective mitigation strategies. The focus is on fifteen predominant security issues, ranging from technical exploits to human-centric attacks.
 

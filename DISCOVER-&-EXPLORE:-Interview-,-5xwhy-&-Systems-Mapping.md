@@ -1,27 +1,29 @@
 # Interview Questions: 
 # SCE - Real Project Digitalization Questionnaire
 
-1. How old are You?
-
-2. What job (field) are You working in/what is your study subject?
-
-3. Do You feel secure on the internet? If yes or no... why?
-
-4. Do You know what Phishing is and how it works?
-
-5. Have you ever received an email that you suspected was a phishing attempt? How did you handle it?
-
-6. How confident are you in your ability to identify phishing emails?
-
-7. If you have received a phishing email before, has it changed Your approach to online security?
-
-8. Do You know about any tools to counteract this threat, and would You be willing to try such software?
-
-9. How many different email addresses do You have?
-
-10. Do You specifically use them for different purposes?
-
-
+1.	Introduction (Background)
+o	"Hi, my name is [Your Name]. We’re conducting a study on how people think about digital security and phishing online. I’d love to get your thoughts based on your experiences."
+2.	Meet 'n Greet
+o	Can you share a bit about yourself? What kind of work or studies are you involved in?
+3.	The "Facts" (Comfortable, Easy Questions)
+o	To get started, may I ask your age range?
+o	Can you briefly describe your profession or study area and how it involves using the internet?
+4.	The Heart of the Matter (Topic Introduction)
+o	When using the internet for things like shopping, banking, or work, how secure do you feel? Could you explain why?
+o	What’s your understanding of phishing? Could you describe how it works in your own words?
+5.	Let’s Explore (Deeper Questions)
+o	Have you ever encountered an email or message that you thought was a phishing attempt? What tipped you off, and how did you respond?
+o	On a scale from 1 to 10, how confident do you feel about your ability to spot phishing emails? Can you share why you gave that rating?
+6.	Follow-up/Why Questions
+o	If you've encountered phishing emails before, did that experience change how you think about online security or your behavior online? In what ways?
+o	What steps or strategies do you personally take to stay secure online? Are these habits you’ve developed over time?
+7.	Additional Exploration
+o	Are you aware of any tools, apps, or software that help protect against phishing? Have you used any of them? If so, how do you find them?
+8.	Scenario-based Probing
+o	Imagine you received an email that looks suspicious asking you to log into a bank account. What would be your first reaction, and what steps would you take to confirm its legitimacy?
+9.	Wrap-up
+o	How many different email addresses do you use, and how do you assign them (personal, work, other purposes)?
+o	Is there anything else you’d like to share about your experiences with online security, phishing, or how you stay safe online?
 
 ____________________________________________________________________________________________________________________________________
 

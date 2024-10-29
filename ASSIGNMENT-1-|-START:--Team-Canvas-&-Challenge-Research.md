@@ -111,5 +111,3 @@ Ransomware Costs in 2023 :
 25+ Shocking Data Breach Statistics & Trends:
   https://www.smbguide.com/data-breach-statistics/ 
 
-
-<img width="887" alt="Value Preposition Canvas" src="https://github.com/user-attachments/assets/623f074f-ae88-44e8-b6f5-3eb54f271477">

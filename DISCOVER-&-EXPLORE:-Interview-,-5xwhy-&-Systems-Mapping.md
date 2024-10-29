@@ -1,6 +1,6 @@
 # Interview 
 ## SCE - Real Project Digitalization Questionnaire
-
+### Questions: 
 1. Introduction (Background)
 "Hi, my name is [Your Name]. We’re conducting a study on how people think about digital security and phishing online. I’d love to get your thoughts based on your experiences."
 
@@ -33,7 +33,10 @@
 - Is there anything else you’d like to share about your experiences with online security, phishing, or how you stay safe online?
 
 ____________________________________________________________________________________________________________________________________
+### Answers:  
 
+
+____________________________________________________________________________________________________________________________________
 # 5x Why
 Ask 5x Why is a method to better understand your problem. The idea is for us to go deeply into our problem and examine it from every angle. 
 

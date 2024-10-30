@@ -11,7 +11,9 @@ ________________________________________________________________________________
 # System Mapping 
 <img width="899" alt="Systems Mapping" src="https://github.com/user-attachments/assets/57b5b96e-e12a-4789-b794-40504047c305">
  
-Here comes the Solution:................................
+Here comes the Solution:
+![Systems Mapping - Team 1](https://github.com/user-attachments/assets/1ec382f5-4be2-4ccd-bf84-5d147a4007fd)
+
 
 ____________________________________________________________________________________________________________________________________
 
@@ -19,7 +21,9 @@ ________________________________________________________________________________
 # Value Preposition Canvas 
 <img width="887" alt="Value Preposition Canvas" src="https://github.com/user-attachments/assets/6a1ffe1f-c3a2-49f6-922b-ff3978ce0920">
 
-Here comes the Solution:................................
+Here comes the Solution:
+![Value Preposition Canvas - Team 1](https://github.com/user-attachments/assets/4332c67c-34df-47e6-8abe-c954357b7663)
+
 
 ____________________________________________________________________________________________________________________________________
 
@@ -28,5 +32,7 @@ ________________________________________________________________________________
 <img width="925" alt="How might we" src="https://github.com/user-attachments/assets/bedffb19-65e9-4e2d-a8b6-df997319f84f">
 
 
-Here comes the Solution:................................
+Here comes the Solution:
+![How Might We ? - Team 1](https://github.com/user-attachments/assets/7fa3ccdd-1e43-4e8e-8560-9e371cbb0065)
+
 

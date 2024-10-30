@@ -43,7 +43,9 @@ Ask 5x Why is a method to better understand your problem. The idea is for us to 
 Here is how: 
 <img width="904" alt="How to ask 5xwhy" src="https://github.com/user-attachments/assets/33a08ff3-e5e2-4afb-838f-58ec9c77e300">
 
-Here comes the solution:.................... 
+-
+
+Here comes the solution:
 ![5xwhy Team 1](https://github.com/user-attachments/assets/e1e6af48-c28a-474c-8a86-77b71d96d3aa)
 
 
@@ -55,8 +57,9 @@ Creating a system mapping to get an overview of all entities, flows and relation
 Here is how:
 <img width="899" alt="Systems Mapping" src="https://github.com/user-attachments/assets/ca0b9555-06b2-4c56-83b2-5d36101c9aa7">
 
+-
+ 
 Here comes the solution: 
-.....................
  
 ![Systems Mapping - Team 1](https://github.com/user-attachments/assets/d8e0ab8d-755a-45be-ad66-18db9605a159)
 

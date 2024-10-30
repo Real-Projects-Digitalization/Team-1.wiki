@@ -5,21 +5,12 @@
 ____________________________________________________________________________________________________________________________________
 
 
-# Research Questions:  
-5. Go to the Wiki in your team repository. Create a Wiki page and include the Team Canvas image. You need to find out the URL of the image that you have just uploaded. -DONE  |  
-
-6. Research the challenge problem: Work your way through the material provided for your challenge (video, reading material) and any other sources you find useful. Please look at the videos ‘How to Research’ and ‘Transforming Data’. | 
-
-7. Identify stakeholders or people with domain knowledge. Talk to them. Describe your observations. | 
-
-8. Create a wiki page where all team members compile their research. Feel free to include a mind map or other visual representation.  
-
-____________________________________________________________________________________________________________________________________
+# Research:  
 
 As part of our collaborative effort, this comprehensive wiki page has been created where all team members can compile their research findings. This page serves as a centralized repository of knowledge and features:
 
 
-## Detailed Descriptions of Each Threat
+### Detailed Descriptions of Each Threat
 ( Summarizing the nature and implications of each identified security issue.)
 
 We have thoroughly analyzed the material provided on critical security threats to websites and online applications. This research has primarily focused on understanding various vulnerabilities and how these pose a risk to web security. The material has provided in-depth insight into different types of threats, such as ransomware attacks, data breaches, and Phishing. Understanding these threats allows us to appreciate the complexity of ensuring robust cyber defense measures.
@@ -43,7 +34,7 @@ This research delves into the landscape of critical security threats affecting w
 8. Failure to Update Systems Regularly: Unpatched systems expose vulnerabilities to attackers. 
 
 
-## Preventative Measures and Best Practices
+### Preventative Measures and Best Practices
 ( Practical advice on mitigating risks associated with each threat.)
 
 Here's a brief outline of preventative measures and best practices for each cybersecurity threat:
@@ -81,7 +72,7 @@ Here's a brief outline of preventative measures and best practices for each cybe
    - Monitor cybersecurity news for vulnerabilities and patches, and apply them promptly to minimize exposure. 
 
 
-## Stakeholder Observations
+### Stakeholder Observations
 ( Insights from discussions with domain experts, capturing diverse perspectives on security challenges.)
 
 1. Private Person/Employees: Primary users of email systems within an organization. They are both potential targets for phishing and pivotal in implementing security practices. 
@@ -96,7 +87,7 @@ After engaging in conversations with various individuals within our community, a
 ![Cybersecurity Threats and Solutions ](https://github.com/user-attachments/assets/250b72f7-eb48-464d-8f22-e3ccc17334be)
 
 
-## Links to Additional Resources
+### Links to Additional Resources
 ( For those interested in diving deeper into specific areas, additional reading materials and video resources are provided)
 
 The 15 Top Critical Security Threats and How to Fix Them:  

@@ -35,6 +35,10 @@
 ____________________________________________________________________________________________________________________________________
 ### Answers:  
 
+[Questionnaire WH1.pdf](https://github.com/user-attachments/files/17579808/Questionnaire.WH1.pdf)
+[Questionnaire WH2.pdf](https://github.com/user-attachments/files/17579809/Questionnaire.WH2.pdf)
+[Questionnaire WH3.pdf](https://github.com/user-attachments/files/17579810/Questionnaire.WH3.pdf)
+
 
 ____________________________________________________________________________________________________________________________________
 # 5x Why

@@ -9,6 +9,16 @@
 ____________________________________________________________________________________________________________________________________
 # Additional Research: 
 
+Different Passwords for different websites? But why not using different E-Mails? 
+
+- Why not other providers/big companies? 
+- Assumptions about the problem
+- Why do people separate their emails? Do they do that at all? 
+- Focus on the E-Mail usage and not the attacks from Spam and others.
+- Is personalized contact Service provider-customer that important in terms of using different emails?
+- What are the costs to this email provider service? 
+- Can we innovate the email design to a chat(simply and easier)? 
+
 ____________________________________________________________________________________________________________________________________
 
 # System Mapping  

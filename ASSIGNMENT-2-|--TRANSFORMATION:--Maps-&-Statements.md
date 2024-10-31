@@ -29,6 +29,6 @@ ________________________________________________________________________________
 # How might we
 ## Problem Statement 
 Here comes the Solution:
-![How Might We ? - Team 1](https://github.com/user-attachments/assets/7fa3ccdd-1e43-4e8e-8560-9e371cbb0065)
+![How might we  - team 1 ](https://github.com/user-attachments/assets/8fcf448e-25d2-4367-a2b1-119e8025800a)
 
 

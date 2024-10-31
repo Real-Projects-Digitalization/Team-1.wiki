@@ -41,7 +41,7 @@ ________________________________________________________________________________
 [Interview_RPD_PP.pdf](https://github.com/user-attachments/files/17586017/Interview_RPD_PP.pdf)
 [Real Project Digitalization - Interview.pdf](https://github.com/user-attachments/files/17586053/Real.Project.Digitalization.-.Interview.pdf)
 
-
+[Person 1.pdf](https://github.com/user-attachments/files/17586327/Person.1.pdf)
 
 
 

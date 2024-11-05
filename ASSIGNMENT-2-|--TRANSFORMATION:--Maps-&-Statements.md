@@ -21,7 +21,10 @@ Different Passwords for different websites? But why not using different E-Mails?
 
 Comparison to VPN usage:
 https://datareportal.com/reports/digital-2021-october-global-statshot?rq=VPN
+
 https://www-statista-com.ezproxy.bib.hm.edu/statistics/1343692/worldwide-virtual-private-network-reasons-usage/
+
+https://www.top10vpn.com/research/vpn-demand-statistics/
 ____________________________________________________________________________________________________________________________________
 
 # System Mapping  

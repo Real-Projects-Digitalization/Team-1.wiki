@@ -19,6 +19,8 @@ Different Passwords for different websites? But why not using different E-Mails?
 - What are the costs to this email provider service? 
 - Can we innovate the email design to a chat(simply and easier)? 
 
+Comparison to VPN usage:
+https://datareportal.com/reports/digital-2021-october-global-statshot?rq=VPN
 ____________________________________________________________________________________________________________________________________
 
 # System Mapping  

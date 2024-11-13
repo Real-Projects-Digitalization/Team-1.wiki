@@ -66,6 +66,6 @@ ________________________________________________________________________________
 # How might we
 ## Problem Statement 
 Here comes the Solution:
-![How might we  - team 1 ](https://github.com/user-attachments/assets/8fcf448e-25d2-4367-a2b1-119e8025800a)
+![New -HMW-Team 1](https://github.com/user-attachments/assets/192ef76d-b767-4439-9c4f-0d77aa665c8d)
 
 

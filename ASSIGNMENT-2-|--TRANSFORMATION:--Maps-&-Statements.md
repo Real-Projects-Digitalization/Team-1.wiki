@@ -38,7 +38,8 @@ ________________________________________________________________________________
 -       https://www.zettasphere.com/how-many-email-addresses-people-typically-use/
 -       https://www.33mail.com/
 -       https://addons.mozilla.org/de/firefox/addon/maskmail/
--	Apple hide my email
+
+### Apple hide my email
 -       https://www.youtube.com/watch?v=RsrpL3lx9JE
 -       https://addy.io/
 -       https://simplelogin.io/

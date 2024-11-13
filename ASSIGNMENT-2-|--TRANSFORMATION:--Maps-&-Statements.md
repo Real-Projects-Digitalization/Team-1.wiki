@@ -4,7 +4,7 @@
 
 ____________________________________________________________________________________________________________________________________
 # Additional Research: 
-
+## Critical thinking
 Different Passwords for different websites? But why not using different E-Mails? 
 
 - Why not other providers/big companies? 

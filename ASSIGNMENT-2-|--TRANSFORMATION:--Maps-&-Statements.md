@@ -36,6 +36,8 @@ Cyber Security Tipps:
 
 Inspiration Website: 
 -	https://privacy.com/
+-       https://proton.me/mail
+-       https://simplelogin.io
 
 Email usage research:
 -	https://www.zettasphere.com/how-many-email-addresses-people-typically-use/

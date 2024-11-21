@@ -2,3 +2,4 @@
 Tasks: 
 <img width="855" alt="Tasks" src="https://github.com/user-attachments/assets/d29bee33-4164-443a-ad16-c906d28308b2">
  
+![Impact Business Model Canvas-1](https://github.com/user-attachments/assets/1f4179ac-62ba-459c-8a8c-c935ee4bc08e)

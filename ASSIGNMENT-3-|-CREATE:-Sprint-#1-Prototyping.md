@@ -7,3 +7,7 @@ Tasks:
 
 ## Business Canva
 ![Impact Business Model Canvas-1](https://github.com/user-attachments/assets/1f4179ac-62ba-459c-8a8c-c935ee4bc08e)
+
+
+#Links 
+datensicherheit_deutschland_EUR_de.xlsx 

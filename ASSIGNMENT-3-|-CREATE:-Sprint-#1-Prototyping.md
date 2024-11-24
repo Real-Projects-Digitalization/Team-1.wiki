@@ -5,8 +5,6 @@ Tasks:
 ## Press Release
 ![Press Release](https://github.com/user-attachments/assets/dcc8253e-6372-42ff-8034-4d8ccfaf8dce)
 
-## Business Canva
-![Impact Business Model Canvas-1](https://github.com/user-attachments/assets/1f4179ac-62ba-459c-8a8c-c935ee4bc08e)
 
 
 #Links 

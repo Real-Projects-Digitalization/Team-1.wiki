@@ -9,9 +9,9 @@ The entire estimation is based on a comparable market segment with far more acce
 
 ## Users
 
-![Market Size Users](https://github.com/user-attachments/assets/9231588c-c284-4aae-b0d9-b4f863831fe9)
+![Market Size Users](https://github.com/user-attachments/assets/9e1376c8-f84c-41dc-98d3-5a85b003f224)
 
 ## Revenues
 To estimate the potential revenues in this market, further assumptions were made. Since PAM and TAM were calculated using different basic estimations, the pricing was also based on two different models. To calculate PAM, the pricing of the direct competitor in the market was researched. For TAM however, an average pricing of web-based security alternatives was considered appropriate.
-![Market Size Revenues](https://github.com/user-attachments/assets/484d8c51-a383-45f2-9676-ef6801fdfa36)
+![Market Size Revenues](https://github.com/user-attachments/assets/b35d6f30-e10d-4a9f-9f44-2febac93c69b)
 

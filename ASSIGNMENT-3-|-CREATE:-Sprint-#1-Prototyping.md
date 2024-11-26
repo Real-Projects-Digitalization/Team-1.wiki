@@ -19,3 +19,6 @@ Tasks:
 
 ## Links 
 https://de.statista.com/outlook/tmo/cybersecurity/cyberloesungen/datensicherheit/deutschland?currency=EUR 
+
+https://www.figma.com/design/aTIDVBDwg9FjMiHFIjUrkQ/Real-Project-Digitalization?node-id=0-1&node-type=canvas&t=nZ8Dyx5YbiM3q7Md-0 
+

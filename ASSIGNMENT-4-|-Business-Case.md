@@ -5,7 +5,7 @@
 
 # Market Size Estimation
 
-The entire estimation is based on a comparable market segment with far more accessable information. Since VPN usage is also, at least partly, to be attributed to security concerns of users, this comparison is deemed appropriate. To avoid the multitude of other reasons, that influence people's decision to use and pay for VPN providers, adequate diminishers had to be researched and applied.
+The entire **TAM** estimation is based on a comparable market segment with far more accessable information. Since VPN usage is also, at least partly, to be attributed to security concerns of users, this comparison is deemed appropriate. To avoid the multitude of other reasons, that influence people's decision to use and pay for VPN providers, adequate diminishers had to be researched and applied.
 
 Regarding **SAM** we also had to consider that apart from potentially not being able to service the entire market due to infrastructure limitations, there also might be customer-dependent constraint. We have to take into account, that not everybody who is potentially interested in a paid email security plan, will be susceptible to chosen advertisement channels. Also, they might expect a more mature and longstanding product history or differ in design perception or prefer a more conventional design philosophy.
 

@@ -5,7 +5,7 @@
 
 # Market Size Estimation
 
-Approximating **PAM** is straight-forward. Potentially every consumer that uses email services could have a interest in secure email communication.
+Approximating **PAM** is straight-forward. Potentially every consumer that uses email services could have an interest in secure email communication.
 
 The entire **TAM** estimation is based on a comparable market segment with far more accessable information. Since VPN usage is also, at least partly, to be attributed to security concerns of users, this comparison is deemed appropriate. To avoid the multitude of other reasons, that influence people's decision to use and pay for VPN providers, adequate diminishers had to be researched and applied.
 

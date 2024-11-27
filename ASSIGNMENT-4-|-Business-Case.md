@@ -2,6 +2,25 @@
 
 ![Impact Business Model Canvas](https://github.com/user-attachments/assets/99b370e1-f795-43c2-8686-0f617263d8cd)
 
+The chosen **Mission Statement** encapsulates the why and how the proposed solution is a valuable addition to the market. Even if the central service can already be accessed, the reach of that service is still minuscule compared to other web-based security solutions.
+
+**Key Partners** to our venture are competitors that offer a similar service. Their software suite could potentially be a source for licensing rather that developing every expected service from the ground up. Additionally, venture capitalists are key partners when it comes to establishing the necessary capital base.
+
+**Key Activities** encompass everything, starting from software development and the creation of the email alias tool that we want to offer. To further develop our service and the central usability aspect, a constant diagnostic review of the chosen design is paramount. To that end, keeping up with market trends and expectations is also a primary goal.
+
+**Key Resources** that we are prepared to manage and need to establish are manifold. Firstly, we need to organize the recruitment of additional software developers that can handle the expected workload. We are however not naive and know that certain features might have to be licensed. To be able to penetrate the market, we will also have to put in place an advertising network that is able to reach our target audience.
+
+The advertisement also plays a central role in the communication **Channels** that the venture will have to rely on. Since the users we want to target are all web-based, or advertisement should entirely focus on that dimension. Nowadays, social media campaigns and influencer-marketing are essential to a successful product launch, which is why we want to make it a key component of our strategy.
+
+When it comes to **Stakeholder Relationships**, the front and center is the ability to offer a set of security services, revolving around email alias creation. To take that idea a step further, we want to heavily lean into the design ideas we developed. Additionally, we see it as our mission to further awareness when it comes to threat exposure in the modern web environment.
+
+The relevant **Stakeholder Segments** include Financiers / Investors, which have a vested interest in the venture succeeding to be able to realize a worthwhile return on investment. They could however also see the societal impact of email security as a benefit worth pursuing. We as founders are of course also a stakeholder as we are also users of our development. Then again, we are also pursuing more selfish goals with chasing self-realization and (job-) security. Our customers (B2C) are driven by a need for security and accessibility in their email software. That makes them just as much stakeholders in our business as our advertisers. They in turn search for a reliable partner that make use of their reach. We can and want to be that partner.
+
+The **Value Proposition** that we want to put forward can be describe as the following: Our service aims to transform an already established software solution that can be improved upon. What often seems to be the problem is that the focus is on the security aspect but are lacking when it comes to usability and accessibility. We don't want to offer a compromise but to accept the challenges and strive to fulfill our promise to make email alias creation straightforward and more broadly utilized.
+
+We want to create **Revenue** by offering a subscription-based system - which is market standard for these kind of services. Due to the nature of the solution and the necessity to continuously push development on security features, any other payment model would be unfeasible. We want to primarily offer our software to private users. We are however not opposed to establishing a B2B focused plan in future.
+
+When it comes to the **Cost Structure** we expect our main expenditure to be for licensing and developing, i.e. personal costs. Another big investment will be the set-up of a convincing marketing campaign. These costs as well as the initial development costs should decrease over time. At that point the continuous costs for upkeep and expansion of server infrastructure will probably make up the greater part of our overall expenses.
 
 # Market Size Estimation
 

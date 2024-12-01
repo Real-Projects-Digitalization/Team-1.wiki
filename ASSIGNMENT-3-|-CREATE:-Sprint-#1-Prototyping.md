@@ -23,9 +23,9 @@ Access the interactive prototype here: https://www.figma.com/design/aTIDVBDwg9Fj
 Screenshots:  
 1. Inbox View: Displays emails categorized by sender for streamlined navigation.  
    (Screenshot: "Inbox Overview")  
-2. Message View:** Enables users to read and respond to emails without navigating away.  
+2. Message View: Enables users to read and respond to emails without navigating away.  
    (Screenshot: "Conversation View")
-3. Compose Email Popup:** A minimalistic email composer for creating and sending new messages.  
+3. Compose Email Popup: A minimalistic email composer for creating and sending new messages.  
    (Screenshot: "Compose Email") 
 
 This prototype demonstrates how Invero Email Manager simplifies email handling for both personal and professional users, prioritizing efficiency and organization.

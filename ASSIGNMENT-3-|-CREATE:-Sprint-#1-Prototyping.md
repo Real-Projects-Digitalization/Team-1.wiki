@@ -6,6 +6,29 @@ Tasks:
 ![Press Release](https://github.com/user-attachments/assets/dcc8253e-6372-42ff-8034-4d8ccfaf8dce)
 
 ## Prototype
+### Prototype Description: Invero Email Manager
+
+Overview: 
+The Invero Email Manager is a digital solution designed to enhance email organization and streamline communication. This prototype offers a user-friendly interface that enables users to manage multiple email aliases effectively. Key functionalities include categorizing emails by sender, quick response options, and seamless navigation between messages.
+
+Features:
+- Categorized Inbox: Emails are grouped by sender, allowing for quick access and efficient organization.
+- Alias Management: Users can create and manage multiple email aliases directly from the interface.
+- Intuitive Design: The clean and modern layout ensures ease of use, even for first-time users.
+- Quick Reply Option: Direct reply boxes integrated within the email view enhance productivity.
+
+Interactive Prototype:
+Access the interactive prototype here: https://www.figma.com/design/aTIDVBDwg9FjMiHFIjUrkQ/Real-Project-Digitalization?node-id=82-843&node-type=frame&t=x9MGLYKtcRePiHdW-0
+
+Screenshots:  
+1. Inbox View: Displays emails categorized by sender for streamlined navigation.  
+   (Screenshot: "Inbox Overview")  
+2. Message View:** Enables users to read and respond to emails without navigating away.  
+   (Screenshot: "Conversation View")
+3. Compose Email Popup:** A minimalistic email composer for creating and sending new messages.  
+   (Screenshot: "Compose Email") 
+
+This prototype demonstrates how Invero Email Manager simplifies email handling for both personal and professional users, prioritizing efficiency and organization.
 
 
 <img width="815" alt="Bildschirmfoto 2024-11-26 um 14 04 28" src="https://github.com/user-attachments/assets/399291af-e148-4502-95ab-c4e1fa3f2256">

@@ -21,7 +21,6 @@ ________________________________________________________________________________
 -       https://datareportal.com/reports/digital-2021-october-global-statshot?rq=VPN
 -       https://www-statista-com.ezproxy.bib.hm.edu/statistics/1343692/worldwide-virtual-private-network-reasons-usage/
 -       https://www.top10vpn.com/research/vpn-demand-statistics/
--       https://www.statista.com/statistics/1343692/worldwide-virtual-private-network-reasons-usage/ 
 
 ### Own Domain Companies:
 -       https://www.united-domains.de/email-website/email/?partner=8&etcc_cmp=SGE-DE-COM-COMX------UDAGl&etcc_grp=&etcc_med=SEA&etcc_par=Google&etcc_bky=domain%20mail&etcc_mty=p&etcc_plc=&etcc_ctv=609847587284&etcc_bde=c&etcc_var=Cj0KCQjw1Yy5BhD-ARIsAI0RbXaxVANewPZIslDGORIEJc_a7lHWXXQcjR6uGdN4r93RIGb5qoRKoEwaAh_1EALw_wcB&itc=8TJQEAE1-237BTV-&utm_source=adwords&utm_medium=ppc&utm_campaign=SGE-DE-COM-COMX------UDAG&utm_term=domain%20mail&matchtype=p&utm_content=%7Badgroup%7D&hsa_acc=8977916208&hsa_cam=14738983576&hsa_grp=131126627201&hsa_ad=609847587284&hsa_src=g&hsa_tgt=kwd-72795300&hsa_kw=domain%20mail&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQjw1Yy5BhD-ARIsAI0RbXaxVANewPZIslDGORIEJc_a7lHWXXQcjR6uGdN4r93RIGb5qoRKoEwaAh_1EALw_wcB&SESSID=9il782oqnn885udggke6i2tq7c

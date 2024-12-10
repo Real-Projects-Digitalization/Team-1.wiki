@@ -34,3 +34,9 @@ Since you mentioned that you already have and use several emails, would you cons
 ## Here comes the feedback 
 [Invero Interview.pdf](https://github.com/user-attachments/files/18080274/Invero.Interview.pdf)
 
+<img width="592" alt="Bildschirmfoto 2024-12-10 um 14 42 47" src="https://github.com/user-attachments/assets/cc2d7d38-6f29-4df2-a1eb-0ea911fb7680">
+ 
+<img width="594" alt="Bildschirmfoto 2024-12-10 um 14 43 30" src="https://github.com/user-attachments/assets/35a6bfb8-679b-473a-a3c0-5ce2ae8ae822">
+
+<img width="590" alt="Bildschirmfoto 2024-12-10 um 14 43 46" src="https://github.com/user-attachments/assets/1152f8ac-09c0-4aff-bf10-e4743911399d">
+

@@ -102,3 +102,4 @@ Ransomware Costs in 2023 :
 25+ Shocking Data Breach Statistics & Trends:
   https://www.smbguide.com/data-breach-statistics/ 
 
+https://www.forbes.com/councils/forbestechcouncil/2024/12/10/turning-ideas-into-action-delivering-sustainable-data-driven-value/? 

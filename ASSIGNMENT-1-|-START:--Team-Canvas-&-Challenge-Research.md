@@ -33,6 +33,7 @@ This research delves into the landscape of critical security threats affecting w
 
 8. Failure to Update Systems Regularly: Unpatched systems expose vulnerabilities to attackers. 
 
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### Preventative Measures and Best Practices
 ( Practical advice on mitigating risks associated with each threat.)

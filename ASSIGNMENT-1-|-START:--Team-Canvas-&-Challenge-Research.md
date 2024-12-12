@@ -74,6 +74,7 @@ Here's a brief outline of preventative measures and best practices for each cybe
    - Establish a routine update and patch management schedule to ensure all software is current.
    - Monitor cybersecurity news for vulnerabilities and patches, and apply them promptly to minimize exposure. 
 
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
 ### Stakeholder Observations
 ( Insights from discussions with domain experts, capturing diverse perspectives on security challenges.)
@@ -89,6 +90,7 @@ After engaging in conversations with various individuals within our community, a
 
 ![Cybersecurity Threats and Solutions ](https://github.com/user-attachments/assets/250b72f7-eb48-464d-8f22-e3ccc17334be)
 
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
 ### Links to Additional Resources
 ( For those interested in diving deeper into specific areas, additional reading materials and video resources are provided)

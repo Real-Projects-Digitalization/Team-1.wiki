@@ -9,7 +9,6 @@ ________________________________________________________________________________
 
 As part of our collaborative effort, this comprehensive wiki page has been created where all team members can compile their research findings. This page serves as a centralized repository of knowledge and features:
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### Detailed Descriptions of Each Threat
 ( Summarizing the nature and implications of each identified security issue.)

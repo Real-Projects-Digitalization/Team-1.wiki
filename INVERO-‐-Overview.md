@@ -1,1 +1,0 @@
-[Team Canvas:](https://github.com/Real-Projects-Digitalization/Team-1/wiki/ASSIGNMENT-1-%7C-START:--Team-Canvas-&-Challenge-Research#team-canvas)

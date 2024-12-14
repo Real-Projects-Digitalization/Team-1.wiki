@@ -40,3 +40,12 @@ Since you mentioned that you already have and use several emails, would you cons
 
 <img width="590" alt="Bildschirmfoto 2024-12-10 um 14 43 46" src="https://github.com/user-attachments/assets/1152f8ac-09c0-4aff-bf10-e4743911399d">
 
+Feedback 2: 
+[Interview and feedback .pdf](https://github.com/user-attachments/files/18136475/Interview.and.feedback.pdf)
+
+Feedback 3: 
+[Additional  interview 1 and fedback .pdf](https://github.com/user-attachments/files/18136477/Additional.interview.1.and.fedback.pdf)
+
+
+
+

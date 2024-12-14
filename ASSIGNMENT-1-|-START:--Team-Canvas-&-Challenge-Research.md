@@ -113,3 +113,4 @@ https://www.statista.com/statistics/420391/spam-email-traffic-share/
 
 https://www.statista.com/statistics/1270424/daily-spam-volume-global/
 
+https://www.statista.com/statistics/420400/spam-email-traffic-share-annual/

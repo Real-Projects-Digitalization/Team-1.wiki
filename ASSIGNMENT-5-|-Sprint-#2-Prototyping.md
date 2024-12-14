@@ -42,6 +42,21 @@ Feedback 2:
 Feedback 3: 
 [Additional  interview 1 and fedback .pdf](https://github.com/user-attachments/files/18136477/Additional.interview.1.and.fedback.pdf)
 
+## Feedback review 
 
+Sprint 2: Usability Testing and Feature Development
+In Sprint 2, your team focused on testing the prototype from Sprint 1 to gather insights and evaluate its usability. Through structured interviews and testing sessions, you explored how users perceive email privacy, their habits, and their interaction with the prototype. The feedback revealed several important trends and areas for improvement.
+
+Many participants shared that they hesitate to provide personal email addresses on unfamiliar websites, often due to concerns about spam, phishing, or data leaks. To address these risks, some users already manage multiple email accounts for different purposes, such as work, personal communication, or online shopping. This habit helps them stay organized and avoid unwanted messages, although it can sometimes become cumbersome to manage.
+
+The concept of generating email aliases tied to a primary account resonated strongly with participants. They saw this feature as a way to enhance privacy, reduce spam, and stay organized. Users highlighted the value of being able to track which alias was leaked in case of a data breach, as it would allow them to take quick action, such as disabling the compromised alias. However, concerns were raised about the security of the tool itself and the potential risks if aliases were not well-protected.
+
+Managing multiple aliases was another area of concern. Participants suggested the addition of features to simplify organization, such as folders or categories, to make it easier to keep track of aliases based on their purpose. Other suggestions included enabling the use of an existing email address as the primary account and offering multilingual support to make the tool accessible to a wider audience.
+
+The prototype’s design received generally positive feedback, with users appreciating its calming and visually appealing interface. However, they recommended emphasizing unread emails more clearly, for instance, by bolding the text, to improve visibility.
+
+Based on the feedback, your team needs to focus on several key improvements. Enhancing security features is crucial to reassure users about the safety of their primary account and the aliases. The alias management system should be refined to include better organization options, such as folders, and should prioritize intuitive usability. Additionally, the prototype should offer flexibility by allowing users to link their existing email addresses and should incorporate multilingual support to meet diverse user needs.
+
+By addressing these concerns and implementing the suggested improvements, your prototype can better meet user expectations and enhance their overall experience. The focus should remain on creating a secure, easy-to-use tool that provides meaningful solutions to common email privacy and organization challenges.
 
 

@@ -57,7 +57,7 @@ The prototype’s design received generally positive feedback, with users apprec
 
 
 
-*** Here comes additional text on how we improved our prototype from the feedback: 
+## Here comes additional text on how we improved our prototype from the feedback: 
 
 Based on the feedback, your team needs to focus on several key improvements. Enhancing security features is crucial to reassure users about the safety of their primary account and the aliases. The alias management system should be refined to include better organization options, such as folders, and should prioritize intuitive usability. Additionally, the prototype should offer flexibility by allowing users to link their existing email addresses and should incorporate multilingual support to meet diverse user needs.
 

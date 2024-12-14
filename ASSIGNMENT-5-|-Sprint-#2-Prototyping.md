@@ -55,8 +55,15 @@ Managing multiple aliases was another area of concern. Participants suggested th
 
 The prototype’s design received generally positive feedback, with users appreciating its calming and visually appealing interface. However, they recommended emphasizing unread emails more clearly, for instance, by bolding the text, to improve visibility.
 
+
+
+*** Here comes additional text on how we improved our prototype from the feedback: 
+
 Based on the feedback, your team needs to focus on several key improvements. Enhancing security features is crucial to reassure users about the safety of their primary account and the aliases. The alias management system should be refined to include better organization options, such as folders, and should prioritize intuitive usability. Additionally, the prototype should offer flexibility by allowing users to link their existing email addresses and should incorporate multilingual support to meet diverse user needs.
 
 By addressing these concerns and implementing the suggested improvements, your prototype can better meet user expectations and enhance their overall experience. The focus should remain on creating a secure, easy-to-use tool that provides meaningful solutions to common email privacy and organization challenges.
+
+
+
 
 

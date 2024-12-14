@@ -117,3 +117,5 @@ https://www.statista.com/statistics/420400/spam-email-traffic-share-annual/
 
 https://www.statista.com/statistics/456500/daily-number-of-e-mails-worldwide/
 
+https://www.statista.com/topics/8002/online-privacy-worldwide/#topicOverview 
+

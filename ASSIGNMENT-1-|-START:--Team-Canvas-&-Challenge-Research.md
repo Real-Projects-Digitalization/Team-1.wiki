@@ -2,7 +2,7 @@
 
 # Team Canvas:
 
-![Team Canvas](https://github.com/user-attachments/assets/63806d21-78a6-489e-8e90-86b78c6945d4)
+![The Team Canvas png](https://github.com/user-attachments/assets/c515a073-bdf0-4caa-9b89-56f5c3ca5e2f)
 
 ____________________________________________________________________________________________________________________________________
 

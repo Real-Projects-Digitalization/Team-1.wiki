@@ -1,4 +1,7 @@
 # Interview 
+
+The purpose of this interview is to gather insights into how individuals perceive online security, particularly in relation to phishing emails and digital threats. By understanding their experiences, habits, and awareness of tools or strategies to stay secure online, we aim to identify key pain points and common behaviors regarding email usage and protection. This research will help us develop a product that enhances email security, addresses phishing risks, and provides practical solutions to improve the digital safety of private users.
+
 ## SCE - Real Project Digitalization Questionnaire
 ### Questions: 
 1. Introduction (Background)
@@ -32,6 +35,7 @@
 - How many different email addresses do you use, and how do you assign them (personal, work, other purposes)?
 - Is there anything else you’d like to share about your experiences with online security, phishing, or how you stay safe online?
 
+
 ____________________________________________________________________________________________________________________________________
 ### Answers:  
 
@@ -46,8 +50,6 @@ ________________________________________________________________________________
 [Real Project Digitalization - Interview.pdf](https://github.com/user-attachments/files/17586053/Real.Project.Digitalization.-.Interview.pdf)
 
 [Person 1.pdf](https://github.com/user-attachments/files/17586327/Person.1.pdf)
-
-
 
 ____________________________________________________________________________________________________________________________________
 # 5x Why

@@ -31,14 +31,7 @@ Screenshots:
 This prototype demonstrates how Invero Email Manager simplifies email handling for both personal and professional users, prioritizing efficiency and organization.
 
 
-<img width="815" alt="Bildschirmfoto 2024-11-26 um 14 04 28" src="https://github.com/user-attachments/assets/399291af-e148-4502-95ab-c4e1fa3f2256">
-
-<img width="958" alt="Bildschirmfoto 2024-11-26 um 14 05 26" src="https://github.com/user-attachments/assets/f6d23fb0-bd22-4528-807b-a80379d6fd42">
-
-<img width="955" alt="Bildschirmfoto 2024-11-26 um 14 05 42" src="https://github.com/user-attachments/assets/346f0505-479f-41c7-ba11-87f9feeca937">
-
-<img width="956" alt="Bildschirmfoto 2024-11-26 um 14 05 50" src="https://github.com/user-attachments/assets/0b08bcc6-b230-4c91-95f7-0edb7321fbc8">
-
+![Screenshots of the first prototype on figma](https://github.com/user-attachments/assets/315be15c-aa35-4552-b91a-cda7318321ec)
 
 ## Links 
 https://de.statista.com/outlook/tmo/cybersecurity/cyberloesungen/datensicherheit/deutschland?currency=EUR 

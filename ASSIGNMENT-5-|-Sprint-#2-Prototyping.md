@@ -30,6 +30,7 @@ Since you mentioned that you already have and use several emails, would you cons
 
 
 5. Show the prototype and gather feedback:
+____________________________________________________________________________________________________________________________________
 
 In this extended interview, we delve deeper into the participants' experiences and thoughts regarding **email usage, privacy, and security**, while also introducing and testing the core features of our product concept.
 
@@ -41,9 +42,9 @@ Lastly, we introduce a **prototype** of our product. By showing the prototype, w
 
 In summary, the extended interview allows us to validate user interest, test the feasibility of our solution, and gather actionable insights to enhance our product for **email privacy and security**.
 
+____________________________________________________________________________________________________________________________________
 
-
-## Here comes the feedback 
+## The feedback 
 
 Feedback 1:
 [Invero Interview.pdf](https://github.com/user-attachments/files/18080274/Invero.Interview.pdf)
@@ -53,6 +54,7 @@ Feedback 2:
 
 Feedback 3: 
 [Additional  interview 1 and fedback .pdf](https://github.com/user-attachments/files/18136477/Additional.interview.1.and.fedback.pdf)
+____________________________________________________________________________________________________________________________________
 
 ## Feedback review 
 
@@ -77,5 +79,5 @@ By addressing these concerns and implementing the suggested improvements, your p
 
 
 
-The Prototype Link: https://www.figma.com/design/3pvOTD5bhQXdYNveVcpCMk/Untitled?node-id=0-1&p=f&t=tKciDVEZdgnpfeka-0 
+[The Prototype Link](https://www.figma.com/design/3pvOTD5bhQXdYNveVcpCMk/Untitled?node-id=0-1&p=f&t=tKciDVEZdgnpfeka-0)
 

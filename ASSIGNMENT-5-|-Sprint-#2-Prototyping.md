@@ -46,14 +46,11 @@ ________________________________________________________________________________
 
 ## The feedback 
 
-Feedback 1:
-[Invero Interview.pdf](https://github.com/user-attachments/files/18080274/Invero.Interview.pdf)
+[Feedback 1](https://github.com/user-attachments/files/18080274/Invero.Interview.pdf)
 
-Feedback 2: 
-[Interview and feedback .pdf](https://github.com/user-attachments/files/18136475/Interview.and.feedback.pdf)
+[Feedback 2](https://github.com/user-attachments/files/18136475/Interview.and.feedback.pdf)
 
-Feedback 3: 
-[Additional  interview 1 and fedback .pdf](https://github.com/user-attachments/files/18136477/Additional.interview.1.and.fedback.pdf)
+[Feedback 3](https://github.com/user-attachments/files/18136477/Additional.interview.1.and.fedback.pdf)
 ____________________________________________________________________________________________________________________________________
 
 ## Feedback review 

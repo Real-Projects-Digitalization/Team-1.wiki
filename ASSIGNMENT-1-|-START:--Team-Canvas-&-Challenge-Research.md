@@ -120,3 +120,6 @@ https://www.statista.com/statistics/456500/daily-number-of-e-mails-worldwide/
 https://www.statista.com/topics/8002/online-privacy-worldwide/#topicOverview 
 
 https://www.statista.com/statistics/617422/online-privacy-measures-worldwide/
+
+https://www.statista.com/statistics/1368219/consumer-data-protection-tools-use-by-type/ 
+

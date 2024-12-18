@@ -31,6 +31,18 @@ Since you mentioned that you already have and use several emails, would you cons
 
 5. Show the prototype and gather feedback:
 
+In this extended interview, we delve deeper into the participants' experiences and thoughts regarding **email usage, privacy, and security**, while also introducing and testing the core features of our product concept.
+
+The **additional questions** focus on exploring whether users currently take steps to protect their email privacy, such as creating multiple email addresses or using temporary ones. By asking about their motivations, effectiveness, and challenges, we aim to uncover how users balance convenience and security in their email habits. Questions regarding their concerns about data tracking, spam, and phishing help us assess the extent to which users feel vulnerable online.
+
+The second part introduces the idea of a tool that generates **multiple email aliases linked to a primary account**. Here, we test users' openness to adopting such a solution, focusing on the perceived **benefits** (e.g., improved privacy, better organization) and **potential concerns** (e.g., managing multiple aliases). This feedback will help us refine our product's value proposition and usability.
+
+Lastly, we introduce a **prototype** of our product. By showing the prototype, we transition from theoretical discussions to practical feedback. Participants are asked to share their impressions, expectations, and suggestions regarding the tool’s design, functionality, and usefulness. This step ensures that the product aligns with users' needs and addresses their concerns effectively. 
+
+In summary, the extended interview allows us to validate user interest, test the feasibility of our solution, and gather actionable insights to enhance our product for **email privacy and security**.
+
+
+
 ## Here comes the feedback 
 
 Feedback 1:

@@ -17,8 +17,7 @@ Features:
 - Intuitive Design: The clean and modern layout ensures ease of use, even for first-time users.
 - Quick Reply Option: Direct reply boxes integrated within the email view enhance productivity.
 
-Interactive Prototype:
-Access the interactive prototype here: https://www.figma.com/design/aTIDVBDwg9FjMiHFIjUrkQ/Real-Project-Digitalization?node-id=82-843&node-type=frame&t=x9MGLYKtcRePiHdW-0
+[Interactive Prototype](https://www.figma.com/design/aTIDVBDwg9FjMiHFIjUrkQ/Real-Project-Digitalization?node-id=82-843&node-type=frame&t=x9MGLYKtcRePiHdW-0)
 
 Screenshots:  
 1. Inbox View: Displays emails categorized by sender for streamlined navigation.  

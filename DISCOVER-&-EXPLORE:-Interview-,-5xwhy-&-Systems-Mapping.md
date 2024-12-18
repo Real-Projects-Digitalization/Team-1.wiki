@@ -51,7 +51,7 @@ ________________________________________________________________________________
 
 [Interview 6](https://github.com/user-attachments/files/17586327/Person.1.pdf)
 
-[Interview 7]()
+[Interview 7](https://github.com/user-attachments/files/18136475/Interview.and.feedback.pdf)
 ____________________________________________________________________________________________________________________________________
 # 5x Why
 Ask 5x Why is a method to better understand your problem. The idea is for us to go deeply into our problem and examine it from every angle. 

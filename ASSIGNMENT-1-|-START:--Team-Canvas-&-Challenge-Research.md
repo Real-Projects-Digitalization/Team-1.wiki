@@ -109,17 +109,17 @@ Ransomware Costs in 2023 :
 
 https://www.forbes.com/councils/forbestechcouncil/2024/12/10/turning-ideas-into-action-delivering-sustainable-data-driven-value/? 
 
-https://www.statista.com/statistics/420391/spam-email-traffic-share/
+[spam-email-traffic-share](https://www.statista.com/statistics/420391/spam-email-traffic-share/)
 
-https://www.statista.com/statistics/1270424/daily-spam-volume-global/
+[daily-spam-volume-global](https://www.statista.com/statistics/1270424/daily-spam-volume-global/)
 
-https://www.statista.com/statistics/420400/spam-email-traffic-share-annual/
+[spam-email-traffic-share-annual](https://www.statista.com/statistics/420400/spam-email-traffic-share-annual/)
 
-https://www.statista.com/statistics/456500/daily-number-of-e-mails-worldwide/
+[daily-number-of-e-mails-worldwide](https://www.statista.com/statistics/456500/daily-number-of-e-mails-worldwide/)
 
-https://www.statista.com/topics/8002/online-privacy-worldwide/#topicOverview 
+[online-privacy-measures-worldwide-overview](https://www.statista.com/topics/8002/online-privacy-worldwide/#topicOverview)
 
-https://www.statista.com/statistics/617422/online-privacy-measures-worldwide/
+[online-privacy-measures-worldwide](https://www.statista.com/statistics/617422/online-privacy-measures-worldwide/=)
 
-https://www.statista.com/statistics/1368219/consumer-data-protection-tools-use-by-type/ 
+[consumer-data-protection-tools-use-by-type](https://www.statista.com/statistics/1368219/consumer-data-protection-tools-use-by-type/)  
 

@@ -34,11 +34,9 @@ This prototype demonstrates how Invero Email Manager simplifies email handling f
 ![Screenshots of the first prototype on figma](https://github.com/user-attachments/assets/315be15c-aa35-4552-b91a-cda7318321ec)
 
 ## Links 
-https://de.statista.com/outlook/tmo/cybersecurity/cyberloesungen/datensicherheit/deutschland?currency=EUR 
+[cyberloesungen](https://de.statista.com/outlook/tmo/cybersecurity/cyberloesungen/datensicherheit/deutschland?currency=EUR)
 
-First Draft: 
-https://miro.com/app/board/uXjVLP-OYIY=/?utm_source=notification&utm_medium=email&utm_campaign=daily-updates&utm_content=view-activity&lid=30y5mo7gxjyz
+[First Draft](https://miro.com/app/board/uXjVLP-OYIY=/?utm_source=notification&utm_medium=email&utm_campaign=daily-updates&utm_content=view-activity&lid=30y5mo7gxjyz)
 
-Prototype link: 
-https://www.figma.com/design/aTIDVBDwg9FjMiHFIjUrkQ/Real-Project-Digitalization?node-id=0-1&node-type=canvas&t=nZ8Dyx5YbiM3q7Md-0 
+[Prototype link](https://www.figma.com/design/aTIDVBDwg9FjMiHFIjUrkQ/Real-Project-Digitalization?node-id=0-1&node-type=canvas&t=nZ8Dyx5YbiM3q7Md-0)
 

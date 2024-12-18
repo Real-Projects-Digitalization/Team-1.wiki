@@ -95,19 +95,15 @@ After engaging in conversations with various individuals within our community, a
 ### Links to Additional Resources
 ( For those interested in diving deeper into specific areas, additional reading materials and video resources are provided)
 
-The 15 Top Critical Security Threats and How to Fix Them:  
- https://www.liquidweb.com/blog/most-common-web-security-problems/ 
+[The 15 Top Critical Security Threats and How to Fix Them](https://www.liquidweb.com/blog/most-common-web-security-problems/)
 
-Ransomware Costs in 2023 :
- https://www.chainalysis.com/blog/ransomware-2024/#:~:text=Ransomware%20payments%20in%202023%20surpassed,ransomware%20is%20an%20escalating%20problem. 
+[Ransomware Costs in 2023](https://www.chainalysis.com/blog/ransomware-2024/#:~:text=Ransomware%20payments%20in%202023%20surpassed,ransomware%20is%20an%20escalating%20problem.)
 
-82 Must-Know Data Breach Statistics [updated 2024]:
- https://www.varonis.com/blog/data-breach-statistics 
+[82 Must-Know Data Breach Statistics (updated 2024)](https://www.varonis.com/blog/data-breach-statistics) 
 
-25+ Shocking Data Breach Statistics & Trends:
-  https://www.smbguide.com/data-breach-statistics/ 
+[25+ Shocking Data Breach Statistics & Trends](https://www.smbguide.com/data-breach-statistics/) 
 
-https://www.forbes.com/councils/forbestechcouncil/2024/12/10/turning-ideas-into-action-delivering-sustainable-data-driven-value/? 
+[turning-ideas-into-action-delivering-sustainable-data-driven-value](https://www.forbes.com/councils/forbestechcouncil/2024/12/10/turning-ideas-into-action-delivering-sustainable-data-driven-value/?)
 
 [spam-email-traffic-share](https://www.statista.com/statistics/420391/spam-email-traffic-share/)
 
@@ -117,7 +113,7 @@ https://www.forbes.com/councils/forbestechcouncil/2024/12/10/turning-ideas-into-
 
 [daily-number-of-e-mails-worldwide](https://www.statista.com/statistics/456500/daily-number-of-e-mails-worldwide/)
 
-[online-privacy-measures-worldwide-overview](https://www.statista.com/topics/8002/online-privacy-worldwide/#topicOverview)
+[Online privacy worldwide - Statistics & Facts](https://www.statista.com/topics/8002/online-privacy-worldwide/#topicOverview)
 
 [online-privacy-measures-worldwide](https://www.statista.com/statistics/617422/online-privacy-measures-worldwide/=)
 

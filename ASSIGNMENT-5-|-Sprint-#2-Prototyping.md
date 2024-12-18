@@ -81,12 +81,10 @@ By addressing these concerns and implementing the suggested improvements, your p
 <img width="885" alt="Sprint #2 nr 1" src="https://github.com/user-attachments/assets/86d5182a-d820-4479-b631-99dcdc4299e1" />
 ____________________________________________________________________________________________________________________________________
 
-
 <img width="874" alt="Sprint #2 nr 2" src="https://github.com/user-attachments/assets/0db88139-7319-4331-878c-fe6f3463b25c" />
 ____________________________________________________________________________________________________________________________________
 
-
-  <img width="837" alt="Sprint #2 nr 3" src="https://github.com/user-attachments/assets/55eed269-80ea-4740-919a-518a9b9c41ee" />
+<img width="837" alt="Sprint #2 nr 3" src="https://github.com/user-attachments/assets/55eed269-80ea-4740-919a-518a9b9c41ee" />
 ____________________________________________________________________________________________________________________________________
 
 

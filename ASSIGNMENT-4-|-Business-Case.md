@@ -41,3 +41,5 @@ The market structure relevant for approximating the **SOM** presents a diverse p
 To estimate the potential revenues in this market, further assumptions were made. Since PAM and TAM were calculated using different basic estimations, the pricing was also based on two different models. To calculate PAM, the pricing of the direct competitor in the market was researched. For TAM however, an average pricing of web-based security alternatives was considered appropriate.
 ![Market Size Revenues](https://github.com/user-attachments/assets/b35d6f30-e10d-4a9f-9f44-2febac93c69b)
 
+
+### Links?

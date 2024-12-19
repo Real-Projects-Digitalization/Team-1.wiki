@@ -9,7 +9,7 @@
 
 **The Problem**
 * [Problem Statement](https://github.com/Real-Projects-Digitalization/Team-1/wiki/The-Problem)
-* [Research & Interview](https://github.com/Real-Projects-Digitalization/Team-1/wiki/DISCOVER-&-EXPLORE:-Interview-,-5xwhy-&-Systems-Mapping)
+* [Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/DISCOVER-&-EXPLORE:-Interview-,-5xwhy-&-Systems-Mapping)
 
 **Our Solution**
 * [Solution Overview](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Our-Solution)

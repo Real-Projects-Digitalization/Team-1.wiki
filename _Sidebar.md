@@ -14,3 +14,7 @@
 **Our Solution**
 * [Solution Overview](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Our-Solution)
 * [Press Release](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Press-Release)
+
+**The Prototype**
+
+**Financials**

@@ -1,6 +1,9 @@
+<a id="businesscase-top"></a>
+
 # Impact Business Model Canvas
 
 ![Impact Business Model Canvas](https://github.com/user-attachments/assets/99b370e1-f795-43c2-8686-0f617263d8cd)
+<p align="right">(<a href="#businesscase-top">back to top</a>)</p>
 
 1. The chosen **Mission Statement** encapsulates the why and how the proposed solution is a valuable addition to the market. Even if the central service can already be accessed, the reach of that service is still minuscule compared to other web-based security solutions.
 
@@ -22,6 +25,8 @@
 
 10. When it comes to the **Cost Structure** we expect our main expenditure to be for licensing and developing, i.e. personal costs. Another big investment will be the set-up of a convincing marketing campaign. These costs as well as the initial development costs should decrease over time. At that point the continuous costs for upkeep and expansion of server infrastructure will probably make up the greater part of our overall expenses.
 
+<p align="right">(<a href="#businesscase-top">back to top</a>)</p>
+
 # Market Size Estimation
 
 Approximating **PAM** is straight-forward. Potentially every consumer that uses email services could have an interest in secure email communication.
@@ -37,6 +42,8 @@ The market structure relevant for approximating the **SOM** presents a diverse p
 
 ![Market Size Users](https://github.com/user-attachments/assets/8f602cce-9962-475e-9253-0666c6386583)
 
+<p align="right">(<a href="#businesscase-top">back to top</a>)</p>
+
 ## Revenue
 
 To estimate the potential revenues in this market, further assumptions were made. Since PAM and TAM were calculated using different basic estimations, the pricing was also based on two different models. To calculate PAM, the pricing of the direct competitor in the market was researched. For TAM however, an average pricing of web-based security alternatives was considered appropriate.
@@ -44,6 +51,7 @@ To estimate the potential revenues in this market, further assumptions were made
 
 
 ***
+<p align="right">(<a href="#businesscase-top">back to top</a>)</p>
 
 ## Sources
 

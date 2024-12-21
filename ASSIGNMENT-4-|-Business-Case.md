@@ -38,8 +38,24 @@ The market structure relevant for approximating the **SOM** presents a diverse p
 ![Market Size Users](https://github.com/user-attachments/assets/8f602cce-9962-475e-9253-0666c6386583)
 
 ## Revenues
+
 To estimate the potential revenues in this market, further assumptions were made. Since PAM and TAM were calculated using different basic estimations, the pricing was also based on two different models. To calculate PAM, the pricing of the direct competitor in the market was researched. For TAM however, an average pricing of web-based security alternatives was considered appropriate.
 ![Market Size Revenues](https://github.com/user-attachments/assets/b35d6f30-e10d-4a9f-9f44-2febac93c69b)
 
 
-### Links?
+***
+
+## Sources
+
+### Potential Addressable Market (PAM):
+> https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/aktuell-quartale.html
+> https://ec.europa.eu/eurostat/databrowser/view/TIN00094/bookmark/table?lang=de&bookmarkId=8ea45bb4-4ac6-4cca-90f3-9c11814f3251
+> https://proton.me/pricing
+> https://www.top10vpn.com/de/was-ist-ein-vpn/vpn-preis/
+
+### Total Addressable Market (TAM):
+> https://datareportal.com/reports/digital-2024-germany
+> https://www-statista-com.ezproxy.bib.hm.edu/statistics/1382869/use-of-virtual-private-networks-vpn-by-country/
+> https://www-statista-com.ezproxy.bib.hm.edu/statistics/1343692/worldwide-virtual-private-network-reasons-usage/
+> https://nordvpn.com/de/blog/nordvpn-umfrage-vpn-nutzung/
+

@@ -18,3 +18,4 @@
 **The Prototype**
 
 **Financials**
+* [Profit & Loss](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Profit-&-Loss-Estimation-2024%E2%80%902029)

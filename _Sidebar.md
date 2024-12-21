@@ -8,12 +8,13 @@
 * [ReadMe](https://github.com/Real-Projects-Digitalization/Team-1?tab=readme-ov-file#readme-ov-file)
 
 **The Problem**
-* [Problem Statement](https://github.com/Real-Projects-Digitalization/Team-1/wiki/The-Problem)
+* [Problem Statement](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Problem-Statement)
 * [Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/DISCOVER-&-EXPLORE:-Interview-,-5xwhy-&-Systems-Mapping)
 
 **Our Solution**
 * [Solution Overview](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Our-Solution)
 * [Press Release](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Press-Release)
+* [Additional Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/ASSIGNMENT-2-%7C--TRANSFORMATION:--Maps-&-Statements)
 
 **The Prototype**
 

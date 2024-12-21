@@ -11,6 +11,6 @@
 ![image](https://github.com/user-attachments/assets/c5264345-607e-4cb8-813b-20a9b3f5bf85)
 
 # Excel File:
-> Important: All estimations are preliminary. Further analysis is required and at the current development stage (significant) changes are to be expected!
+> Important: All estimations are preliminary. Further analysis is required and at the current development stage, (significant) changes are to be expected!
 
 [P&L Estimation INVERO LLC.xlsx](https://github.com/user-attachments/files/18218875/P.L.Estimation.INVERO.LLC.xlsx)

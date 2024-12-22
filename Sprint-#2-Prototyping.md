@@ -1,6 +1,6 @@
 <a id="prototype-top"></a>
 
-# Sprint #2 Prototyping
+# Feedback & Prototyping
 
 During the second phase of prototyping, additional feedback was gathered which helped to refine the current prototype. That included everything from new feature being added to polishing of existing functionalities.
 

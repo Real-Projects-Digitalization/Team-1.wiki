@@ -23,22 +23,25 @@ Features:
    (Screenshot: "Create Alias")  
 
 This prototype demonstrates how Invero Email Manager simplifies email handling for both personal and professional users, prioritizing efficiency and organization.
+<br>
+<br>
 
 ### Inbox Overview
+
 ![Prototype 1](https://github.com/user-attachments/assets/b62df7c7-adb0-4ff8-949f-0b3e2b26d41f)
+<p align="right">(<a href="#prototype1-top">back to top</a>)</p>
 
 ### Conversation View
 ![Prototype 2](https://github.com/user-attachments/assets/8ecff885-e525-4c71-85fe-1f02a7d4aa18)
-
-<p align="right">(<a href="#prototype1-top">back to top</a>)</p>
+<br>
+<br>
 
 ### Compose Email
 ![Prototype 3](https://github.com/user-attachments/assets/54e967c1-7fd3-4377-ace0-8ecfbb37b3d7)
+<p align="right">(<a href="#prototype1-top">back to top</a>)</p>
 
 ### Create Alias
 ![Prototype 4](https://github.com/user-attachments/assets/c8b8ffe5-3d27-46a2-9bec-78e7686ce16b)
-
-<p align="right">(<a href="#prototype1-top">back to top</a>)</p>
 
 ## Links 
 [Statista - Cyberlösungen](https://de.statista.com/outlook/tmo/cybersecurity/cyberloesungen/datensicherheit/deutschland?currency=EUR)

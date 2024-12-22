@@ -9,6 +9,7 @@
 ---
 
 * [ReadMe](https://github.com/Real-Projects-Digitalization/Team-1?tab=readme-ov-file#readme-ov-file)
+* [Meet the Team](https://github.com/Real-Projects-Digitalization/Team-1/wiki/The-Team)
 
 **The Problem**
 ---

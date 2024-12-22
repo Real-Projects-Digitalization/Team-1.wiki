@@ -1,6 +1,12 @@
 <a id="prototype-top"></a>
 
-# Additional questions to the interview – Testing & Feedback
+# Sprint #2 Prototyping
+
+During the second phase of prototyping, additional feedback was gathered which helped to refine the current prototype. That included everything from new feature being added to polishing of existing functionalities.
+
+***
+
+## Additional questions to the interview – Testing & Feedback
 
 1. Let’s Explore (Deeper Questions)
 • Have you ever felt hesitant to share your personal email address online? Why or why not?
@@ -67,7 +73,7 @@ The prototype’s design received generally positive feedback, with users apprec
 
 <p align="right">(<a href="#prototype-top">back to top</a>)</p>
 
-## Here comes additional text on how we improved our prototype from the feedback - eventually with pictures.
+## The Prototype during Sprint #2
 
 Based on the feedback, our team focused on several key improvements. Enhancing security features is crucial to reassure users about the safety of their primary account and the aliases. Allthough not under the scope of the current development cycle, this issue is to be addressed in the near future. The alias management system will be refined to include better organization options, such as folders, and will prioritize intuitive usability. Additionally, the prototype will offer flexibility by allowing users to link their existing email addresses and also incorporate multilingual support to meet diverse user needs.
 

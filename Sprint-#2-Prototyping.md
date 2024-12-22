@@ -5,7 +5,6 @@
 During the second phase of prototyping, additional feedback was gathered which helped to refine the current prototype. That included everything from new feature being added to polishing of existing functionalities.
 
 ***
-____________________________________________________________________________________________________________________________________
 
 ## Sprint #2 Analysis 
 

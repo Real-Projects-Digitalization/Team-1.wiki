@@ -1,5 +1,6 @@
 <a id="oursolution-top"></a>
 
+# What is INVERO
 In today’s digital world, Our email inboxes are overwhelmed with messages from countless services, social networks, online stores, newsletters, causing clutter, spam, and privacy risks. But what if you could encapsulate every digital ecosystem with simplicity and security?
 
 Using different emails for different services is highly recommended, just like using unique passwords. It enhances privacy, reduces risks from data breaches, and keeps your online presence secure. But let’s face it: managing multiple email addresses is complicated and impractical.

@@ -1,25 +1,34 @@
 
 ![image](https://github.com/user-attachments/assets/69b9ca9e-2cca-4e70-898c-e3f74a4ba5f8)
 
+<br>
+<br>
+
+
 
 
 **Wiki**
+***
 
 * [ReadMe](https://github.com/Real-Projects-Digitalization/Team-1?tab=readme-ov-file#readme-ov-file)
 
 **The Problem**
+***
 * [Problem Statement](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Problem-Statement)
 * [Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/DISCOVER-&-EXPLORE:-Interview-,-5xwhy-&-Systems-Mapping)
 
 **Our Solution**
+***
 * [Solution Overview](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Our-Solution)
 * [Press Release](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Press-Release)
 * [Investor Pitch](https://github.com/Real-Projects-Digitalization/Team-1/wiki/INVERO-%E2%80%90-Pitch)
 * [Additional Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/ASSIGNMENT-2-%7C--TRANSFORMATION:--Maps-&-Statements)
 
 **The Prototype**
+***
 * [Prototype Sprint #2](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Sprint-%232-Prototyping)
 
 **Financials & Business Case**
+***
 * [Business Case](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Business-Case)
 * [Profit & Loss](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Profit-&-Loss-Estimation-2024%E2%80%902029)

@@ -16,3 +16,6 @@ With Invero, you can enjoy the benefits of secure and compartmentalized email ma
 
 <p align="right">(<a href="#oursolution-top">back to top</a>)</p>
 
+[Value Proposition Canvas](https://github.com/user-attachments/assets/169d1d53-ff20-4d56-bc33-de61e1cbce03)
+
+

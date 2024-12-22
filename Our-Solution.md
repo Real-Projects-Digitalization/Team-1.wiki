@@ -14,7 +14,6 @@ With Invero, you can enjoy the benefits of secure and compartmentalized email ma
 ![Screenshot 2024-12-22 160527](https://github.com/user-attachments/assets/15c83521-d969-4725-ae40-8cc5cb3f06d9)
 
 
-<p align="right">(<a href="#oursolution-top">back to top</a>)</p>
 
 ***
 
@@ -23,3 +22,4 @@ With Invero, you can enjoy the benefits of secure and compartmentalized email ma
 ![Value Proposition Canvas](https://github.com/user-attachments/assets/169d1d53-ff20-4d56-bc33-de61e1cbce03)
 
 
+<p align="right">(<a href="#oursolution-top">back to top</a>)</p>

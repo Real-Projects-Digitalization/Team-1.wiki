@@ -1,8 +1,5 @@
-# What to do:
+<a id="additionalresearch-top"></a>
 
-<img width="937" alt="Assignment 2" src="https://github.com/user-attachments/assets/5526260c-fc92-4336-8855-9dad50868b44">
-
-____________________________________________________________________________________________________________________________________
 # Additional Research: 
 Research Analysis: Email Spam and Security Statistics
 1. Global Spam Volume Trends:
@@ -29,6 +26,7 @@ For Businesses: Increased vulnerability to phishing attacks, resulting in financ
 Conclusion and Opportunities:
 This analysis shows the urgent need for advanced email management and security solutions to address global spam and phishing challenges. Developing tools that integrate spam filtering, email anonymization, and secure data categorization will address these issues effectively. Solutions tailored to reduce spam volumes and phishing risks, particularly in high-risk regions like Russia and the U.S., could create significant market opportunities while enhancing cybersecurity for users and businesses alike.
 
+<p align="right">(<a href="#additionalresearch-top">back to top</a>)</p>
 
 ## Critical thinking
 Different Passwords for different websites? But why not using different E-Mails? 
@@ -70,3 +68,4 @@ ________________________________________________________________________________
 -       https://addy.io/
 -       https://simplelogin.io/
 
+<p align="right">(<a href="#additionalresearch-top">back to top</a>)</p>

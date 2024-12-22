@@ -1,7 +1,7 @@
 <a id="problemstatement-top"></a>
 
 # The Problem
-In today’s digital world, our email inboxes are overwhelmed with messages from countless services—social networks, online stores, newsletters—causing clutter, spam, and privacy risks. But what if you could encapsulate every digital ecosystem with simplicity and security?
+In today’s digital world, our email inboxes are overwhelmed with messages from countless services, social networks, online stores, newsletters causing clutter, spam, and privacy risks. But what if you could encapsulate every digital ecosystem with simplicity and security?
 
 That’s why we created Invero, a revolutionary email service designed to bring order, security, and privacy to your inbox.
 ____________________________________________________________________________________________________________________________________

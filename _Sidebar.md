@@ -26,7 +26,7 @@
 
 **The Prototype**
 ---
-* [Prototype Sprint #1](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Sprint-%231-Prototyping)
+* [Prototype Sprint #1](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Prototype-Sprint-%231)
 * [Prototype Sprint #2](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Sprint-%232-Prototyping)
 
 **Financials & Business Case**

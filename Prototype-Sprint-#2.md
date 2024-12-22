@@ -93,13 +93,15 @@ By addressing these concerns and implementing the suggested improvements, our pr
 
 Screeshots anpassen!!!!
 
-<img width="885" alt="Sprint #2 nr 1" src="https://github.com/user-attachments/assets/86d5182a-d820-4479-b631-99dcdc4299e1" />
+![Invero Screenshot 1](https://github.com/user-attachments/assets/5273fbbe-cbe3-42dc-b0df-8c9218eda0b3)
 
 ***
-<img width="874" alt="Sprint #2 nr 2" src="https://github.com/user-attachments/assets/0db88139-7319-4331-878c-fe6f3463b25c" />
+![Inverso Screenshot 2](https://github.com/user-attachments/assets/d7b2848c-d5b4-4947-b321-512f3fadab9a)
+
 
 ***
-<img width="837" alt="Sprint #2 nr 3" src="https://github.com/user-attachments/assets/55eed269-80ea-4740-919a-518a9b9c41ee" />
+![Inverso Screenshot 3](https://github.com/user-attachments/assets/cf78a49b-4d05-4735-bf8a-6a750e41b7ac)
+
 
 ***
 

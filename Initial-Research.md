@@ -1,10 +1,4 @@
-<a id="wiki-top"></a>
-
-# Team Canvas:
-
-![The Team Canvas png](https://github.com/user-attachments/assets/c515a073-bdf0-4caa-9b89-56f5c3ca5e2f)
-
-____________________________________________________________________________________________________________________________________
+<a id="research-top"></a>
 
 
 # Research:  
@@ -35,7 +29,7 @@ This research delves into the landscape of critical security threats affecting w
 
 8. Failure to Update Systems Regularly: Unpatched systems expose vulnerabilities to attackers. 
 
-<p align="right">(<a href="#wiki-top">back to top</a>)</p>
+<p align="right">(<a href="#research-top">back to top</a>)</p>
 
 ### Preventative Measures and Best Practices
 ( Practical advice on mitigating risks associated with each threat.)
@@ -74,7 +68,7 @@ Here's a brief outline of preventative measures and best practices for each cybe
    - Establish a routine update and patch management schedule to ensure all software is current.
    - Monitor cybersecurity news for vulnerabilities and patches, and apply them promptly to minimize exposure. 
 
-<p align="right">(<a href="#wiki-top">back to top</a>)</p>
+<p align="right">(<a href="#research-top">back to top</a>)</p>
 
 ### Stakeholder Observations
 ( Insights from discussions with domain experts, capturing diverse perspectives on security challenges.)
@@ -90,7 +84,7 @@ After engaging in conversations with various individuals within our community, a
 
 ![Cybersecurity Threats and Solutions ](https://github.com/user-attachments/assets/250b72f7-eb48-464d-8f22-e3ccc17334be)
 
-<p align="right">(<a href="#wiki-top">back to top</a>)</p>
+<p align="right">(<a href="#research-top">back to top</a>)</p>
 
 ____________________________________________________________________________________________________________________________________
 ### Additional research

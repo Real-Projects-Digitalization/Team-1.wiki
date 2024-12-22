@@ -1,15 +1,15 @@
 
 ![Screenshot 2024-12-22 160847](https://github.com/user-attachments/assets/417f0da6-4e13-44ac-a098-f8deb839f353)
-### Victor
+### Victor Mont’ Mor
 
-### Philipp
+### Philipp Prell
 Hi, my name is Philipp. I'm studying Digital Media & Print at "Hochschule München" and right now im in the seventh semester. I like beeing creative and working on design and innovative Solutions. In this project I focused on ...
 
-### Bejane
+### Bejane Lushka
 
-### Wolfgang
+### Wolfgang Hilzenbecher
 
-### Vincent
+### Vincent Schmid
 
 # Team Canvas:
 

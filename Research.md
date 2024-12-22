@@ -80,6 +80,9 @@ After engaging in conversations with various individuals within our community, a
 
 ![Cybersecurity Threats and Solutions ](https://github.com/user-attachments/assets/250b72f7-eb48-464d-8f22-e3ccc17334be)
 
+![image](https://github.com/user-attachments/assets/66f88535-7732-40d3-99cd-f1c02b4ac657)
+During our research we stumbled upon a video of a german youtuber that explained the problems he had, when somewhere somehow an E-mail-Password-combination of his got leaked and he lost a few of the accounts that were linked to this combination. This example showed most of the same problems we have also seen in our interviews and additional research.
+
 <p align="right">(<a href="#research-top">back to top</a>)</p>
 
 ____________________________________________________________________________________________________________________________________

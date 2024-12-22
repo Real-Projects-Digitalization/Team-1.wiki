@@ -1,8 +1,8 @@
 <a id="businesscase-top"></a>
 
 # Impact Business Model Canvas
+![Impact Business Model Canvas V3-1](https://github.com/user-attachments/assets/62496f83-a289-420a-af87-520a0a253eed)
 
-![Impact Business Model Canvas](https://github.com/user-attachments/assets/99b370e1-f795-43c2-8686-0f617263d8cd)
 <p align="right">(<a href="#businesscase-top">back to top</a>)</p>
 
 1. The chosen **Mission Statement** encapsulates the why and how the proposed solution is a valuable addition to the market. Even if the central service can already be accessed, the reach of that service is still minuscule compared to other web-based security solutions.

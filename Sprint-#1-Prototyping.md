@@ -24,8 +24,6 @@ Features:
 
 This prototype demonstrates how Invero Email Manager simplifies email handling for both personal and professional users, prioritizing efficiency and organization.
 
-<p align="right">(<a href="#prototype1-top">back to top</a>)</p>
-
 ### Inbox Overview
 ![Prototype 1](https://github.com/user-attachments/assets/b62df7c7-adb0-4ff8-949f-0b3e2b26d41f)
 

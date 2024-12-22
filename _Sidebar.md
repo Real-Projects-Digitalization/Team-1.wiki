@@ -15,7 +15,7 @@
 ---
 * [Problem Statement](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Problem-Statement)
 * [Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Initial-Research)
-* [Interviews](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Interview-,-5xwhy-&-Systems-Mapping)
+* [Interviews](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Interviews)
 
 **Our Solution**
 ---

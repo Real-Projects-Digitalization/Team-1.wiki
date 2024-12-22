@@ -1,6 +1,6 @@
 
 ![Screenshot 2024-12-22 160847](https://github.com/user-attachments/assets/417f0da6-4e13-44ac-a098-f8deb839f353)
-### Victor...
+### Victor
 
 ### Philipp
 

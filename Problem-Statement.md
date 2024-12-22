@@ -9,7 +9,7 @@ Here we have created a system mapping to get an overview of all entities, flows 
 ____________________________________________________________________________________________________________________________________
 
 
-# Value Preposition Canvas 
+# Value Proposition Canvas 
 <p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
 
 ![Value Preposition Canvas - Team 1](https://github.com/user-attachments/assets/4332c67c-34df-47e6-8abe-c954357b7663)

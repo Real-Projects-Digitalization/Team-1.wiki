@@ -66,7 +66,7 @@ Since you mentioned that you already have and use several emails, would you cons
 
 [Feedback 5](https://github.com/user-attachments/files/18221441/Real.Project.Digitalization.-.Testing.Feedback.David.pdf)
 
-____________________________________________________________________________________________________________________________________
+***
 
 ## Feedback Review 
 
@@ -82,6 +82,8 @@ Managing multiple aliases was another area of concern. Participants suggested th
 The prototype’s design received generally positive feedback, with users appreciating its calming and visually appealing interface. However, they recommended emphasizing unread emails more clearly, for instance, by bolding the text, to improve visibility.
 
 <p align="right">(<a href="#prototype-top">back to top</a>)</p>
+
+***
 
 ## The Prototype during Sprint #2
 

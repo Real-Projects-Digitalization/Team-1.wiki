@@ -13,6 +13,9 @@ Features:
 - Quick Reply Option: Direct reply boxes integrated within the email view enhance productivity.
 
 ## Screenshots:  
+
+![Prototype Sprint1](https://github.com/user-attachments/assets/c1d3c8a3-aaae-45c9-8d95-da79779b0517)
+
 1. Inbox View: Displays emails categorized by sender for streamlined navigation.  
    (Screenshot: "Inbox Overview")  
 2. Message View: Enables users to read and respond to emails without navigating away.  

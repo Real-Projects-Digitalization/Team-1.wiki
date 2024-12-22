@@ -26,8 +26,6 @@ This prototype demonstrates how Invero Email Manager simplifies email handling f
 
 <p align="right">(<a href="#prototype1-top">back to top</a>)</p>
 
-![Prototype Sprint1](https://github.com/user-attachments/assets/080a204a-5c96-4b3b-9909-4cc206187f4a)
-
 ### Inbox Overview
 ![Prototype 1](https://github.com/user-attachments/assets/b62df7c7-adb0-4ff8-949f-0b3e2b26d41f)
 

@@ -8,7 +8,7 @@ Hi, my name is Philipp. I'm studying Digital Media & Print at "Hochschule Münch
 ### Bejane Lushka
 
 ### Wolfgang Hilzenbecher
-Servus, I am Wolfgang - the guy for the Financials and Analysis. Currently I am studying Business Administration at the Hochschule München jin the seventh semester. My professional passion is Controlling so my part was the preparation and documentation of the business case and the pricing. Furthermore, I was responsible to create a little P&L estimation. I pitched in whenever there was additional manpower required. 
+Servus, I am Wolfgang - the guy for the Financials and Analysis. Currently I am studying Business Administration at the Hochschule München in the seventh semester. My professional passion is Controlling so my part was the preparation and documentation of the business case and the pricing. Furthermore, I was responsible for creating a little P&L estimation. Other than that, I pitched in whenever there was additional manpower required. 
 
 ### Vincent Schmid
 

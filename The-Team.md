@@ -1,0 +1,6 @@
+# Team Canvas:
+
+Our team met during the Real-Projects-Digitalization course at the Hochschule München. Every team member took over a specific role while the multitude of decisions that had to be made were reached as a team.
+____________________________________________________________________________________________________________________________________
+![The Team Canvas png](https://github.com/user-attachments/assets/c515a073-bdf0-4caa-9b89-56f5c3ca5e2f)
+

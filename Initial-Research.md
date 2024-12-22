@@ -83,7 +83,7 @@ After engaging in conversations with various individuals within our community, a
 <p align="right">(<a href="#research-top">back to top</a>)</p>
 
 ____________________________________________________________________________________________________________________________________
-### Additional research
+# Additional research
 
 Email Security: An Increasing Challenge in the Digital Age
 
@@ -96,10 +96,9 @@ Spam and malicious emails also exploit weak privacy controls, with attackers lev
 The growing number of online tools for data protection, such as password managers and ad blockers, reflects user demand for digital security solutions. However, current offerings lack integration and focus on email security specifically, leaving an opportunity for innovative products to streamline protection. A dedicated product that combines advanced spam filtering, multi-factor authentication, VPN integration, and automated email categorization would significantly address these concerns, improving security and user experience in today’s digitalized environment.
 
 
-<a id="research-top"></a>
+<a id="additionalresearch-top"></a>
 
-# Additional Research: 
-Research Analysis: Email Spam and Security Statistics
+Research Analysis: Email Spam and Security Statistics: 
 1. Global Spam Volume Trends:
 Between October 2020 and September 2021, the global daily spam volume demonstrated significant fluctuations, peaking in July 2021 with nearly 283 billion spam emails sent daily, out of a total of 336.41 billion emails. By August 2021, spam volumes dropped significantly to 65.50 billion emails daily, but by September, spam activity resurged, increasing by 36% to reach 88.88 billion emails daily, out of a total of 105.67 billion emails. This demonstrates the cyclical and persistent nature of spam activity, driven by fluctuating tactics and resources used by spammers.
 
@@ -124,7 +123,7 @@ For Businesses: Increased vulnerability to phishing attacks, resulting in financ
 Conclusion and Opportunities:
 This analysis shows the urgent need for advanced email management and security solutions to address global spam and phishing challenges. Developing tools that integrate spam filtering, email anonymization, and secure data categorization will address these issues effectively. Solutions tailored to reduce spam volumes and phishing risks, particularly in high-risk regions like Russia and the U.S., could create significant market opportunities while enhancing cybersecurity for users and businesses alike.
 
-<p align="right">(<a href="#research-top">back to top</a>)</p>
+<p align="right">(<a href="#additionalresearch-top">back to top</a>)</p>
 
 ____________________________________________________________________________________________________________________________________
 

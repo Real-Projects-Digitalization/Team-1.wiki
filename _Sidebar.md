@@ -19,7 +19,7 @@
 
 **Our Solution**
 ---
-* [Solution Overview](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Our-Solution)
+* [Solution Overview](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Solution-Overview)
 * [Press Release](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Press-Release)
 * [Investor Pitch](https://github.com/Real-Projects-Digitalization/Team-1/wiki/INVERO-%E2%80%90-Pitch)
 * [Additional Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Additional-Research)

@@ -31,6 +31,6 @@ ________________________________________________________________________________
 # 5xWhy
 <p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
 
-We have used the 5xWhy system to gain a better understanding of our problem. By getting more deeply involved with the chosen problem and examining it from multiple angles we were able to make out early shortcomings in our assumtions.
+We have used the 5xWhy system to gain a better understanding of our problem. By getting more deeply involved with the problem of why not more people use multiple email addresses and examining the issue from multiple angles, we were able to make out early shortcomings in our assumtions. I also made obvious to us, how we could leverage the current market niche that was not services by the established providers.
 
 ![image](https://github.com/user-attachments/assets/2ec5eb75-3119-4a42-a063-30f732d439b6)

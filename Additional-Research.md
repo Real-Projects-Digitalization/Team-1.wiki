@@ -1,34 +1,4 @@
-<a id="additionalresearch-top"></a>
-
-# Additional Research: 
-Research Analysis: Email Spam and Security Statistics
-1. Global Spam Volume Trends:
-Between October 2020 and September 2021, the global daily spam volume demonstrated significant fluctuations, peaking in July 2021 with nearly 283 billion spam emails sent daily, out of a total of 336.41 billion emails. By August 2021, spam volumes dropped significantly to 65.50 billion emails daily, but by September, spam activity resurged, increasing by 36% to reach 88.88 billion emails daily, out of a total of 105.67 billion emails. This demonstrates the cyclical and persistent nature of spam activity, driven by fluctuating tactics and resources used by spammers.
-
-2. Regional Contributors to Spam:
-In 2022, Russia accounted for 31.5% of global spam emails, making it the largest contributor to unsolicited spam. The United States, although not leading in spam origin, remains a significant source of email traffic overall. This highlights the need for region-specific interventions and monitoring to combat spam at its source.
-
-3. Spam as a Growing Global Challenge:
-As of December 2023, spam accounted for 46.8% of global email traffic, underscoring its pervasive impact on email systems. This high percentage illustrates the challenges faced by email providers and users in distinguishing legitimate communication from spam.
-
-4. Malicious Spam and Cybersecurity Threats:
-Spam emails are not just an annoyance; they are a significant vector for malicious attacks such as phishing.
-
-Phishing attacks are a primary tool for cybercriminals, with 27% of businesses globally experiencing 4 to 6 successful attacks per year.
-Another 15% of businesses reported over 50 bulk phishing attacks annually, many leading to consumer data breaches.
-These figures highlight the critical threat posed by phishing emails, making it imperative for businesses to adopt advanced email filtering and security protocols to protect sensitive data.
-
-5. Implications for Users and Businesses:
-The persistent rise in spam and malicious activity highlights two primary issues:
-
-For Individual Users: Growing concerns over personal data privacy, inbox clutter, and identity theft risks.
-For Businesses: Increased vulnerability to phishing attacks, resulting in financial losses, reputational damage, and regulatory penalties due to data breaches.
-Conclusion and Opportunities:
-This analysis shows the urgent need for advanced email management and security solutions to address global spam and phishing challenges. Developing tools that integrate spam filtering, email anonymization, and secure data categorization will address these issues effectively. Solutions tailored to reduce spam volumes and phishing risks, particularly in high-risk regions like Russia and the U.S., could create significant market opportunities while enhancing cybersecurity for users and businesses alike.
-
-<p align="right">(<a href="#additionalresearch-top">back to top</a>)</p>
-
-## Critical thinking
+# Critical thinking
 Different Passwords for different websites? But why not using different E-Mails? 
 
 - Why not other providers/big companies? 

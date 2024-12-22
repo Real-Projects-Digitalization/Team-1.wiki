@@ -38,3 +38,27 @@ This prototype demonstrates how Invero Email Manager simplifies email handling f
 
 [Prototype Link](https://www.figma.com/design/aTIDVBDwg9FjMiHFIjUrkQ/Real-Project-Digitalization?node-id=0-1&node-type=canvas&t=nZ8Dyx5YbiM3q7Md-0)
 
+## Logo Design
+[First-Logo-Inspiration](https://github.com/user-attachments/assets/9802f361-93de-4773-b0bd-db20aa81179d)
+
+[Invero_logo_blue_Letters](https://github.com/user-attachments/assets/a2ecb4e1-0e00-4f3d-88cd-a963b1aaa0a0)
+
+[Invero_white](https://github.com/user-attachments/assets/57052ca9-a63e-4f8a-8c56-2e46f4c16971)
+
+[Invero_Logo_white](https://github.com/user-attachments/assets/78ce94d1-95af-4c66-9d8e-d0da8f641983)
+
+[Invero_blue](https://github.com/user-attachments/assets/c801c944-e096-446b-817b-64a19029aefc)
+
+[Invero_Logo_blue](https://github.com/user-attachments/assets/a08b55b1-e76b-45ac-bf3b-224792a0f187)
+
+[Invero_black](https://github.com/user-attachments/assets/7d9bc3ca-8639-49b1-a140-5b9188ac5d11)
+
+[Invero_Logo_black](https://github.com/user-attachments/assets/bb5a593d-123a-4eaa-b517-e612c318476e)
+
+
+
+
+
+
+
+

@@ -7,6 +7,8 @@ Hi, my name is Philipp. I'm studying Digital Media & Print at "Hochschule Münch
 
 ### Bejane Lushka
 
+Hello, I'm Becky, and I study Business Administration at HM Business School. I’m a strategic thinker with a background in finance and controlling, and I enjoy creating solutions to make everyday processes more efficient and risk-free. With strong interpersonal skills, I thrive in collaborative environments and excel at managing projects from start to finish.
+
 ### Wolfgang Hilzenbecher
 Servus, I am Wolfgang - the guy for the Financials and Analysis. Currently I am studying Business Administration at the Hochschule München in the seventh semester. My professional passion is Controlling so my part was the preparation and documentation of the business case and the pricing. Furthermore, I was responsible for creating a little P&L estimation. Other than that, I pitched in whenever there was additional manpower required. 
 

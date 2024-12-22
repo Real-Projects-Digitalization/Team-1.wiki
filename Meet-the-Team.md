@@ -3,7 +3,7 @@
 ### Victor Mont’ Mor
 
 ### Philipp Prell
-Hi, my name is Philipp. I'm studying Digital Media & Print at "Hochschule München" and right now im in the seventh semester. I like beeing creative and working on design and innovative Solutions. In this project I focused on ...
+Hi, my name is Philipp. I'm studying Digital Media & Print at "Hochschule München" and right now im in the seventh semester. I like beeing creative and working on design and innovative Solutions. In this project I focused on finding ideas for our Solution as well as the logo design. 
 
 ### Bejane Lushka
 

@@ -18,6 +18,7 @@
 * [Additional Research](https://github.com/Real-Projects-Digitalization/Team-1/wiki/ASSIGNMENT-2-%7C--TRANSFORMATION:--Maps-&-Statements)
 
 **The Prototype**
+* [Prototype Sprint #2](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Sprint-%232-Prototyping)
 
 **Financials & Business Case**
 * [Business Case](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Business-Case)

@@ -5,15 +5,6 @@ Here we have created a system mapping to get an overview of all entities, flows 
 
 ![Systems Mapping - Team 1](https://github.com/user-attachments/assets/1ec382f5-4be2-4ccd-bf84-5d147a4007fd)
 
-
-____________________________________________________________________________________________________________________________________
-
-
-# Value Proposition Canvas 
-<p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
-
-![Value Preposition Canvas - Team 1](https://github.com/user-attachments/assets/4332c67c-34df-47e6-8abe-c954357b7663)
-
 ____________________________________________________________________________________________________________________________________
 
 # How might we

@@ -33,5 +33,4 @@ ________________________________________________________________________________
 
 We have used the 5xWhy system to gain a better understanding of our problem. By getting more deeply involved with the chosen problem and examining it from multiple angles we were able to make out early shortcomings in our assumtions.
 
-
-![5xwhy Team 1](https://github.com/user-attachments/assets/e1e6af48-c28a-474c-8a86-77b71d96d3aa)
+![image](https://github.com/user-attachments/assets/2ec5eb75-3119-4a42-a063-30f732d439b6)

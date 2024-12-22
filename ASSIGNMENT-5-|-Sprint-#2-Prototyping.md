@@ -1,7 +1,4 @@
-<img width="1199" alt="Bildschirmfoto 2024-11-26 um 14 00 19" src="https://github.com/user-attachments/assets/728ecaf6-6703-4883-86c6-a7a2e04e968b">
-
-<img width="957" alt="Bildschirmfoto 2024-11-26 um 14 00 41" src="https://github.com/user-attachments/assets/22960262-045c-4741-9e52-f40891e435a6">
-
+<a id="prototype-top"></a>
 
 # Additional questions to the interview – Testing & Feedback
 
@@ -42,9 +39,9 @@ Lastly, we introduce a **prototype** of our product. By showing the prototype, w
 
 In summary, the extended interview allows us to validate user interest, test the feasibility of our solution, and gather actionable insights to enhance our product for **email privacy and security**.
 
-____________________________________________________________________________________________________________________________________
+<p align="right">(<a href="#prototype-top">back to top</a>)</p>
 
-## The feedback 
+## The Feedback 
 
 [Feedback 1](https://github.com/user-attachments/files/18080274/Invero.Interview.pdf)
 
@@ -55,10 +52,10 @@ ________________________________________________________________________________
 [Feedback 4](https://github.com/user-attachments/files/18220347/Real.Project.Digitalization.-.Testing.Feedback.Emma.pdf)
 ____________________________________________________________________________________________________________________________________
 
-## Feedback review 
+## Feedback Review 
 
 Sprint 2: Usability Testing and Feature Development
-In Sprint 2, your team focused on testing the prototype from Sprint 1 to gather insights and evaluate its usability. Through structured interviews and testing sessions, you explored how users perceive email privacy, their habits, and their interaction with the prototype. The feedback revealed several important trends and areas for improvement.
+In Sprint 2, our team focused on testing the prototype from Sprint 1 to gather insights and evaluate its usability. Through structured interviews and testing sessions, we explored how users perceive email privacy, their habits, and their interaction with the prototype. The feedback revealed several important trends and areas for improvement.
 
 Many participants shared that they hesitate to provide personal email addresses on unfamiliar websites, often due to concerns about spam, phishing, or data leaks. To address these risks, some users already manage multiple email accounts for different purposes, such as work, personal communication, or online shopping. This habit helps them stay organized and avoid unwanted messages, although it can sometimes become cumbersome to manage.
 
@@ -68,14 +65,15 @@ Managing multiple aliases was another area of concern. Participants suggested th
 
 The prototype’s design received generally positive feedback, with users appreciating its calming and visually appealing interface. However, they recommended emphasizing unread emails more clearly, for instance, by bolding the text, to improve visibility.
 
-
+<p align="right">(<a href="#prototype-top">back to top</a>)</p>
 
 ## Here comes additional text on how we improved our prototype from the feedback - eventually with pictures.
 
-Based on the feedback, your team needs to focus on several key improvements. Enhancing security features is crucial to reassure users about the safety of their primary account and the aliases. The alias management system should be refined to include better organization options, such as folders, and should prioritize intuitive usability. Additionally, the prototype should offer flexibility by allowing users to link their existing email addresses and should incorporate multilingual support to meet diverse user needs.
+Based on the feedback, our team focused on several key improvements. Enhancing security features is crucial to reassure users about the safety of their primary account and the aliases. Allthough not under the scope of the current development cycle, this issue is to be addressed in the near future. The alias management system will be refined to include better organization options, such as folders, and will prioritize intuitive usability. Additionally, the prototype will offer flexibility by allowing users to link their existing email addresses and also incorporate multilingual support to meet diverse user needs.
 
-By addressing these concerns and implementing the suggested improvements, your prototype can better meet user expectations and enhance their overall experience. The focus should remain on creating a secure, easy-to-use tool that provides meaningful solutions to common email privacy and organization challenges.
+By addressing these concerns and implementing the suggested improvements, our prototype can better meet user expectations and enhance their overall experience. The focus should remain on creating a secure, easy-to-use tool that provides meaningful solutions to common email privacy and organization challenges.
 
+Screeshots anpassen!!!!
 
 <img width="885" alt="Sprint #2 nr 1" src="https://github.com/user-attachments/assets/86d5182a-d820-4479-b631-99dcdc4299e1" />
 ____________________________________________________________________________________________________________________________________
@@ -85,6 +83,8 @@ ________________________________________________________________________________
 ____________________________________________________________________________________________________________________________________
 
 
-[The Prototype Link](https://www.figma.com/design/3pvOTD5bhQXdYNveVcpCMk/Untitled?node-id=0-1&p=f&t=tKciDVEZdgnpfeka-0)
+# Prototype Link
 
-[Final Presentation](#)
+[INVERO Prototype Figma](https://www.figma.com/design/3pvOTD5bhQXdYNveVcpCMk/Untitled?node-id=0-1&p=f&t=tKciDVEZdgnpfeka-0)
+
+

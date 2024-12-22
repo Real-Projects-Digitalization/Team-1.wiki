@@ -91,12 +91,12 @@ Based on the feedback, our team focused on several key improvements. Enhancing s
 
 By addressing these concerns and implementing the suggested improvements, our prototype can better meet user expectations and enhance their overall experience. The focus should remain on creating a secure, easy-to-use tool that provides meaningful solutions to common email privacy and organization challenges.
 
-Screeshots anpassen!!!!
 
 ![Invero Screenshot 1](https://github.com/user-attachments/assets/5273fbbe-cbe3-42dc-b0df-8c9218eda0b3)
 
 ***
-![Inverso Screenshot 2](https://github.com/user-attachments/assets/d7b2848c-d5b4-4947-b321-512f3fadab9a)
+
+![Invero Screenshot 2](https://github.com/user-attachments/assets/5b1c57a4-eb3e-4279-9875-5d6cdd8196d2)
 
 
 ***

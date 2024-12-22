@@ -31,4 +31,5 @@
 **Financials & Business Case**
 ---
 * [Business Case](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Business-Case)
+* [Pricing](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Pricing-Research)
 * [Profit & Loss](https://github.com/Real-Projects-Digitalization/Team-1/wiki/Profit-&-Loss-Estimation-2024%E2%80%902029)

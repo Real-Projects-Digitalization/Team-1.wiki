@@ -1,10 +1,18 @@
 <a id="problemstatement-top"></a>
 
 # The Problem
-In today’s digital world, our email inboxes are overwhelmed with messages from countless services, social networks, online stores, newsletters causing clutter, spam, and privacy risks. But what if you could encapsulate every digital ecosystem with simplicity and security?
 
-That’s why we created Invero, a revolutionary email service designed to bring order, security, and privacy to your inbox.
-____________________________________________________________________________________________________________________________________
+Email security and organization are critical challenges in today’s digital environment. Users face persistent threats from phishing attacks, data leaks, and unauthorized access, exposing sensitive personal and professional information to potential breaches. These issues are compounded by the overwhelming volume of emails many people receive daily, ranging from critical correspondence to spam, making it difficult to manage communication effectively.
+
+Key pain points include:
+
+1. Phishing and Security Risks: Cybercriminals exploit email systems to deceive users into sharing sensitive data or clicking malicious links, leading to compromised accounts and data breaches.
+2. Inbox Overload: The sheer volume of emails, including newsletters, promotions, and spam, makes it challenging for users to locate and prioritize important messages.
+3. Privacy Concerns: Sharing primary email addresses for online registrations or services increases exposure to unsolicited messages and potential cyber threats.
+
+These challenges affect a broad spectrum of users, from professionals managing critical business communications to individuals handling everyday tasks. Without effective tools to address these issues, users face reduced productivity, compromised data security, and unnecessary stress in managing their email systems.
+
+***
 
 # System Mapping  
 Here we have created a system mapping to get an overview of all entities, flows and relationships that make up the ecosystem around our project. This is to help us better understand all the moving parts that have to be considered when trying to tackle the problem around email security.

@@ -1,6 +1,6 @@
 <a id="interview-top"></a>
 
-# Interview 
+# The Interview 
 
 The purpose of this interview is to gather insights into how individuals perceive online security, particularly in relation to phishing emails and digital threats. By understanding their experiences, habits, and awareness of tools or strategies to stay secure online, we aim to identify key pain points and common behaviors regarding email usage and protection. This research will help us develop a product that enhances email security, addresses phishing risks, and provides practical solutions to improve the digital safety of private users.
 
@@ -55,31 +55,3 @@ ________________________________________________________________________________
 [Interview 6](https://github.com/user-attachments/files/17586327/Person.1.pdf)
 
 [Interview 7](https://github.com/user-attachments/files/18136475/Interview.and.feedback.pdf)
-____________________________________________________________________________________________________________________________________
-# 5x Why
-Ask 5x Why is a method to better understand our problem. The idea is for us was to get more deeply involved with the chosen problem and to examine it from multiple angles. 
-
-
-
-<img width="904" alt="How to ask 5xwhy" src="https://github.com/user-attachments/assets/33a08ff3-e5e2-4afb-838f-58ec9c77e300">
-
-<br>
-<p align="right">(<a href="#interview-top">back to top</a>)</p>
-<br>
-
-![5xwhy Team 1](https://github.com/user-attachments/assets/e1e6af48-c28a-474c-8a86-77b71d96d3aa)
-
-
-
-____________________________________________________________________________________________________________________________________ 
-# Systems Mapping 
-Here we have created a system mapping to get an overview of all entities, flows and relationships that make up the ecosystem around our project. This is to help us better understand all the moving parts that have to be considered when trying to tackle the problem around email security.
-
-<img width="899" alt="Systems Mapping" src="https://github.com/user-attachments/assets/ca0b9555-06b2-4c56-83b2-5d36101c9aa7">
-
-<br>
-<p align="right">(<a href="#interview-top">back to top</a>)</p>
-<br>
-
-![Systems Mapping - Team 1](https://github.com/user-attachments/assets/d8e0ab8d-755a-45be-ad66-18db9605a159)
-

@@ -1,6 +1,6 @@
 # Critical thinking
-Different Passwords for different websites? But why not using different E-Mails? 
 
+- Different Passwords for different websites? But why not using different E-Mails? 
 - Why not other providers/big companies? 
 - Assumptions about the problem
 - Why do people separate their emails? Do they do that at all? 
@@ -9,7 +9,21 @@ Different Passwords for different websites? But why not using different E-Mails?
 - What are the costs to this email provider service? 
 - Can we innovate the email design to a chat(simply and easier)? 
 
-____________________________________________________________________________________________________________________________________
+***
+
+# Research Results
+
+Through our research and critical thinking, we’ve identified several key insights that are shaping the development of our email alias provider solution. By questioning the traditional reliance on passwords, we’re exploring a more dynamic and user-friendly approach to digital security through the use of multiple email addresses. We’ve also analyzed whether users actively separate their emails and why, uncovering behaviors and needs that will directly influence the features we offer.
+
+We’re positioning our solution to stand out from major email providers by focusing on user-centric design and personalized service. Our research has challenged us to think critically about costs and the potential to innovate email interfaces, such as integrating a chat-like design to make email management simpler, faster, and more engaging.
+
+Drawing comparisons with VPN usage, we’ve learned how much users value privacy, anonymity, and control over their digital presence. This insight is guiding us to incorporate similar privacy-focused features, ensuring that our solution meets the demand for greater security and discretion online.
+
+We’ve also explored the potential of custom domain solutions to inspire premium features for business users, while tools like Apple’s “Hide My Email” have highlighted the growing demand for spam prevention and enhanced privacy. Analyzing services such as Privacy.com, ProtonMail, and SimpleLogin has given us practical examples of how to deliver a seamless and user-friendly experience.
+
+Finally, examining email usage trends has confirmed the market need for a tool that simplifies managing multiple addresses. This validation strengthens our belief in the potential of our project to improve the way people organize their emails and protect their data. With these insights, we are confident in building a secure, innovative, and intuitive email alias provider that truly meets the needs of modern users. 
+
+***
 
 ### Comparison to VPN usage:
 -       https://datareportal.com/reports/digital-2021-october-global-statshot?rq=VPN

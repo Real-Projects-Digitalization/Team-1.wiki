@@ -37,4 +37,3 @@ We have used the 5xWhy system to gain a better understanding of our problem. By 
 ![image](https://github.com/user-attachments/assets/2ec5eb75-3119-4a42-a063-30f732d439b6)
 
 <p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
-***

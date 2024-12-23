@@ -19,20 +19,22 @@ Here we have created a system mapping to get an overview of all entities, flows 
 
 ![Systems Mapping - Team 1](https://github.com/user-attachments/assets/1ec382f5-4be2-4ccd-bf84-5d147a4007fd)
 
-____________________________________________________________________________________________________________________________________
+***
+<p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
 
 # How might we
-<p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
 
 Your "How Might We" question focuses on improving email alias usage to make it more user-friendly and engaging for customers. It aims to inspire innovative solutions by addressing challenges in the current system, targeting specific users such as private individuals, employees, IT teams, managers, or decision-makers, and ensuring the result is easy to use, secure, intuitive, and engaging for a seamless experience. 
 
 ![New -HMW-Team 1](https://github.com/user-attachments/assets/192ef76d-b767-4439-9c4f-0d77aa665c8d)
 
-____________________________________________________________________________________________________________________________________
-
-# 5xWhy
+***
 <p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
 
+# 5xWhy
 We have used the 5xWhy system to gain a better understanding of our problem. By getting more deeply involved with the problem of why not more people use multiple email addresses and examining the issue from multiple angles, we were able to make out early shortcomings in our assumtions. I also made obvious to us, how we could leverage the current market niche that was not services by the established providers.
 
 ![image](https://github.com/user-attachments/assets/2ec5eb75-3119-4a42-a063-30f732d439b6)
+
+<p align="right">(<a href="#problemstatement-top">back to top</a>)</p>
+***

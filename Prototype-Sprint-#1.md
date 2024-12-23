@@ -17,13 +17,13 @@ Features:
 ![Prototype Sprint1](https://github.com/user-attachments/assets/c1d3c8a3-aaae-45c9-8d95-da79779b0517)
 
 1. Inbox View: Displays emails categorized by sender for streamlined navigation.  
-   (Screenshot: "Inbox Overview")  
+   
 2. Message View: Enables users to read and respond to emails without navigating away.  
-   (Screenshot: "Conversation View")
+  
 3. Compose Email Popup: A minimalistic email composer for creating and sending new messages.  
-   (Screenshot: "Compose Email") 
+ 
 4. New Alias Creation: Enables users to set up a new email alias for a connected and user-friendly creation process.
-   (Screenshot: "Create Alias")  
+   
 
 This prototype demonstrates how Invero Email Manager simplifies email handling for both personal and professional users, prioritizing efficiency and organization.
 <br>

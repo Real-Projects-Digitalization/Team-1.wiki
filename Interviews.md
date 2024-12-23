@@ -50,8 +50,13 @@ ________________________________________________________________________________
 
 [Interview 4](https://github.com/user-attachments/files/17586017/Interview_RPD_PP.pdf)
 
-[Interview 5](https://github.com/user-attachments/files/17586053/Real.Project.Digitalization.-.Interview.pdf)
+[Interview 5](https://github.com/user-attachments/files/18233824/Interview.Maria.pdf)
 
-[Interview 6](https://github.com/user-attachments/files/17586327/Person.1.pdf)
+[Interview 6](https://github.com/user-attachments/files/17586053/Real.Project.Digitalization.-.Interview.pdf)
 
-[Interview 7](https://github.com/user-attachments/files/18136475/Interview.and.feedback.pdf)
+[Interview 7](https://github.com/user-attachments/files/17586327/Person.1.pdf)
+
+[Interview 8](https://github.com/user-attachments/files/18136475/Interview.and.feedback.pdf)
+
+
+

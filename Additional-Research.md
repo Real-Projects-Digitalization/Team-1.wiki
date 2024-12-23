@@ -25,7 +25,7 @@ Finally, examining email usage trends has confirmed the market need for a tool t
 
 ***
 
-# Links 
+### Links to Additional Resources
 
 ### Comparison to VPN usage:
 -       https://datareportal.com/reports/digital-2021-october-global-statshot?rq=VPN

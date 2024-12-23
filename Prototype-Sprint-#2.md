@@ -94,14 +94,28 @@ By addressing these concerns and implementing the suggested improvements, our pr
 
 ![Invero Screenshot 1](https://github.com/user-attachments/assets/5273fbbe-cbe3-42dc-b0df-8c9218eda0b3)
 
+
+1. Inbox View: Displays emails categorized by sender for streamlined navigation.
+2. New Alias Creation: Enables users to set up a new email alias for a connected and user-friendly creation process. 
+3. Social Media Folder: Displays emails categorized by sender, specifically for messages related to one purpose, such as social media notifications.
+4. Entertainment Folder: Displays emails categorized by sender, specifically for messages related to one purpose, such as Intertainment notifications.
+
 ***
 
 ![Invero Screenshot 2](https://github.com/user-attachments/assets/5b1c57a4-eb3e-4279-9875-5d6cdd8196d2)
 
+5. Priority Folder: Displays emails categorized by sender, specifically for messages related to one purpose, such as Bank notifications.
+6. Compose Email Popup: A minimalistic email composer for creating and sending new messages.
+7. Manage Aliases: Allows users to create, modify, and delete email aliases, enabling better organization and enhanced privacy for different purposes.
+8. Message View:  Enables users to read, respond to emails, and engage in real-time chat conversations without navigating away from the interface.
 
 ***
 ![Inverso Screenshot 3](https://github.com/user-attachments/assets/cf78a49b-4d05-4735-bf8a-6a750e41b7ac)
 
+9. Sender Profile: Provides detailed information about the sender to help users quickly identify and manage interactions.
+10. Filter by Shipping Sender: Allows users to view emails exclusively from shipping-related senders, helping to track deliveries and confirmations efficiently.
+11. Filter by Customer Support: Displays emails specifically from customer support contacts, ensuring quick access to service-related communications.
+12. Filter by Malicious Emails: Identifies and segregates potentially harmful or suspicious emails, enhancing security and reducing risks.
 
 ***
 

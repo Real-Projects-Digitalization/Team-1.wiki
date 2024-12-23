@@ -1,6 +1,7 @@
 
 ![Screenshot 2024-12-22 160847](https://github.com/user-attachments/assets/417f0da6-4e13-44ac-a098-f8deb839f353)
 ### Victor Mont’ Mor
+In the Real Project course, my team of five simulated the creation of a real product and business. We worked collaboratively throughout all stages, from brainstorming to the final presentation. My primary focus was on developing the prototype of our product. This experience taught me valuable lessons about teamwork, organization, market analysis, business development, and creating effective and convincing pitches. It was an enriching journey that strengthened both my technical and entrepreneurial skills.
 
 ### Philipp Prell
 Hi, my name is Philipp. I'm studying Digital Media & Print at "Hochschule München" and right now im in the seventh semester. I like beeing creative and working on design and innovative Solutions. In this project I focused on finding ideas for our Solution as well as the logo design. 
